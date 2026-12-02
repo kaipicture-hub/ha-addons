@@ -359,6 +359,16 @@ function startFlip(s) {
   }, 1100);
   box.onclick = () => { paused = !paused; $("#flip-tag", s).textContent = paused ? "▶ Bewegung" : "⏸ Bewegung"; };
 }
+function katalogHtml(k) {
+  const li = (a) => (a || []).map((x) => `<li>${esc(x)}</li>`).join("");
+  const stufe = { knieschonend: "knieschonend", vorsicht: "Vorsicht", meiden: "meiden" }[k.knie] || "";
+  return `${k.orte && k.orte.length ? `<div class="muted small" style="margin-top:4px">${esc(k.orte.join(" · "))}</div>` : ""}
+    <label>Ausgangsposition</label><div class="desc">${esc(k.ausgangsposition)}</div>
+    <label>Ausführung</label><ol class="steps">${li(k.schritte)}</ol>
+    ${k.fehler && k.fehler.length ? `<label>Typische Fehler</label><ul class="steps">${li(k.fehler)}</ul>` : ""}
+    ${k.atmung ? `<label>Atmung</label><div class="desc">${esc(k.atmung)}</div>` : ""}
+    ${k.knie_hinweis ? `<div class="knee-note ${esc(k.knie)}"><b>Knie: ${stufe}</b><br>${esc(k.knie_hinweis)}</div>` : ""}`;
+}
 function youtubeId(url) {
   const m = String(url).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
   return m ? m[1] : "";
@@ -366,28 +376,31 @@ function youtubeId(url) {
 function videoHtml(e) {
   const search = "https://www.youtube.com/results?search_query=" + encodeURIComponent(e.name + " Ausführung richtig");
   let player = "";
-  if (e.video_url) {
-    const yt = youtubeId(e.video_url);
+  const own = e.video_url || (e.katalog && e.katalog.video_url) || "";
+  if (own) {
+    const yt = youtubeId(own);
     player = yt
       ? `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0&playsinline=1" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`
-      : `<a href="${esc(e.video_url)}" target="_blank" rel="noopener">Video öffnen ↗</a>`;
+      : `<a href="${esc(own)}" target="_blank" rel="noopener">Video öffnen ↗</a>`;
   } else if (e.wger_video) {
     player = `<div class="video"><video src="${esc(e.wger_video)}" controls playsinline loop muted preload="metadata"></video></div>`;
   }
-  return `<label>Ausführungsvideo</label>${player}
+  const kanal = !e.video_url && e.katalog && e.katalog.video_kanal ? `<div class="muted small">Video: ${esc(e.katalog.video_kanal)}</div>` : "";
+  return `<label>Ausführungsvideo</label>${player}${kanal}
     <div class="row" style="margin-top:6px"><input id="vid-url" class="grow" placeholder="YouTube-Link einfügen" value="${esc(e.video_url || "")}">
       <button class="secondary" id="vid-save">Speichern</button></div>
     <a class="small" href="${search}" target="_blank" rel="noopener">Passendes Video auf YouTube suchen ↗</a>`;
 }
 
 // ------------------------------------------------------------ ÜBUNGEN
-const exFilter = { q: "", muscle: "", category: "", knee: false, fav: false, images: false };
+const exFilter = { q: "", muscle: "", category: "", kat: false, knee: false, fav: false, images: false };
 let filtersCache;
 async function loadExercises() {
   const p = new URLSearchParams();
   if (exFilter.q) p.set("q", exFilter.q);
   if (exFilter.muscle) p.set("muscle", exFilter.muscle);
   if (exFilter.category) p.set("category", exFilter.category);
+  if (exFilter.kat) p.set("kat", "1");
   if (exFilter.knee) p.set("knee", "1");
   if (exFilter.fav) p.set("fav", "1");
   if (exFilter.images) p.set("images", "1");
@@ -400,6 +413,7 @@ function exerciseFilterHtml(f) {
       <select id="ex-c" class="grow"><option value="">Alle Kategorien</option>${f.categories.map((m) => `<option ${m === exFilter.category ? "selected" : ""}>${esc(m)}</option>`).join("")}</select>
     </div>
     <div class="chips" style="margin-bottom:8px">
+      <button class="chip ${exFilter.kat ? "on" : ""}" data-t="kat">✓ Katalog</button>
       <button class="chip ${exFilter.knee ? "on" : ""}" data-t="knee">Knieschonend</button>
       <button class="chip ${exFilter.fav ? "on" : ""}" data-t="fav">★ Favoriten</button>
       <button class="chip ${exFilter.images ? "on" : ""}" data-t="images">Mit Bild</button>
@@ -409,7 +423,7 @@ function exerciseListHtml(list) {
   if (!list.length) return `<div class="empty">Keine Übungen gefunden</div>`;
   return list.map((e) => `<div class="list-item" data-id="${e.id}">
     <div class="thumb" style="${e.has_image ? `background-image:url(img/${e.id})` : ""}">${e.has_image ? "" : muscleFigure(e, 24)}</div>
-    <div class="grow"><b>${e.favorite ? "★ " : ""}${esc(e.name)}</b> ${kneeBadge(e.knee_safe)}
+    <div class="grow"><b>${e.favorite ? "★ " : ""}${esc(e.name)}</b> ${kneeBadge(e.knee_safe)}${e.katalog ? ' <span class="badge kat">Katalog</span>' : ""}
       <div class="muted small">${esc([...new Set([e.category, ...e.muscles])].filter(Boolean).join(" · "))}</div></div></div>`).join("");
 }
 function bindExerciseFilters(root, refresh) {
@@ -470,7 +484,7 @@ async function exerciseSheet(id) {
       <button class="chip ${e.knee_safe === 0 ? "on" : ""}" data-k="0">meiden</button>
       <button class="chip ${e.knee_safe == null ? "on" : ""}" data-k="">unklar</button>
     </div>
-    ${e.description ? `<label>Ausführung</label><div class="desc">${esc(e.description)}</div>` : ""}
+    ${e.katalog ? katalogHtml(e.katalog) : e.description ? `<label>Ausführung</label><div class="desc">${esc(e.description)}</div>` : ""}
     ${videoHtml(e)}
     <label>Eigene Notiz</label><input id="ex-note" value="${esc(e.notes)}" placeholder="z. B. Füße enger, nur halbe ROM">
     ${hist.length ? `<hr><h2>Fortschritt</h2><div class="muted small">${hist.length} Einheiten${best ? " · Bestwert " + fmtNum(best) + " kg" : ""}</div>

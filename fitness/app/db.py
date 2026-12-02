@@ -110,7 +110,7 @@ def _migrate(con):
     """Neue Spalten für bestehende Datenbanken nachrüsten."""
     cols = {r[1] for r in con.execute("PRAGMA table_info(exercises)")}
     for name, ddl in (("images", "TEXT DEFAULT '[]'"), ("video_url", "TEXT DEFAULT ''"),
-                      ("wger_video", "TEXT DEFAULT ''")):
+                      ("wger_video", "TEXT DEFAULT ''"), ("katalog", "TEXT DEFAULT ''")):
         if name not in cols:
             con.execute(f"ALTER TABLE exercises ADD COLUMN {name} {ddl}")
     con.commit()
@@ -159,6 +159,10 @@ def exercise_row(r):
             r[k] = json.loads(r.get(k) or "[]")
         except ValueError:
             r[k] = []
+    try:
+        r["katalog"] = json.loads(r.get("katalog") or "null")
+    except ValueError:
+        r["katalog"] = None
     r["has_image"] = bool(r.get("image_local") or r.get("image_url"))
     # Anzahl Bilder für die Bewegungs-Animation (eigenes Foto ersetzt die wger-Bilder)
     if r.get("custom"):

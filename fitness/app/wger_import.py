@@ -136,6 +136,8 @@ def run_import():
             url = page.get("next")
         db.set_setting("wger_imported", db.today())
         db.set_setting("wger_import_version", IMPORT_VERSION)
+        import katalog  # Katalog nach dem Import erneut drüberlegen (wger überschreibt Name/Bilder)
+        katalog.apply()
     except Exception as e:  # noqa: BLE001 – Fehler wird in der App angezeigt
         status["error"] = str(e)
     finally:

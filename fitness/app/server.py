@@ -4,6 +4,7 @@ Läuft hinter Home-Assistant-Ingress. Zugriff wird nur vom Ingress-Gateway erlau
 das Panel ist in config.yaml auf Admins beschränkt.
 """
 import base64
+import hashlib
 import json
 import mimetypes
 import os
@@ -16,6 +17,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 import db
+import katalog
 import wger_import
 
 PORT = int(os.environ.get("PORT", "8099"))
@@ -308,10 +310,12 @@ def api_exercises(h, m):
         where.append("knee_safe=1")
     if qs.get("fav") == "1":
         where.append("favorite=1")
+    if qs.get("kat") == "1":
+        where.append("katalog!=''")
     if qs.get("images") == "1":
         where.append("(image_url!='' OR image_local!='')")
     rows = db.q(f"""SELECT * FROM exercises WHERE {' AND '.join(where)}
-                    ORDER BY favorite DESC, knee_safe DESC, custom DESC, name LIMIT 300""", args)
+                    ORDER BY favorite DESC, (katalog!='') DESC, knee_safe DESC, custom DESC, name LIMIT 300""", args)
     return [db.exercise_row(r) for r in rows]
 
 
@@ -664,7 +668,7 @@ class Handler(BaseHTTPRequestHandler):
         mt = re.match(r"^img/(\d+)(?:/(\d+))?$", path)
         if mt:
             n = int(mt[2] or 0)
-            return self._image(int(mt[1])) if n == 0 else self._image_n(int(mt[1]), n)
+            return self._image_n(int(mt[1]), n)
         if path in ("", "index.html"):
             path = "index.html"
         full = os.path.realpath(os.path.join(STATIC, path))
@@ -706,13 +710,15 @@ class Handler(BaseHTTPRequestHandler):
     def _image_n(self, eid, n):
         """Weitere wger-Bilder (z. B. Endposition) – werden beim ersten Abruf lokal gespeichert."""
         e = db.exercise_row(db.q1("SELECT * FROM exercises WHERE id=?", (eid,)))
+        if e and n == 0 and (e["custom"] or e["image_local"] or not e["images"]):
+            return self._image(eid)  # eigenes Foto bzw. bisheriges Einzelbild
         if not e or e["custom"] or n >= len(e["images"]):
             return self._send(404, "Kein Bild", "text/plain")
         url = e["images"][n]
         if url.startswith("/"):
             url = wger_import.WGER + url
         ext = os.path.splitext(urlparse(url).path)[1].lower() or ".png"
-        path = os.path.join(db.IMG_DIR, f"wger_{e['wger_id']}_{n}{ext}")
+        path = os.path.join(db.IMG_DIR, "r_" + hashlib.sha1(url.encode()).hexdigest()[:16] + ext)
         if not os.path.isfile(path):
             try:
                 wger_import.fetch_image(url, path)
@@ -742,6 +748,7 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     db.con()
     # Beim ersten Start Übungsdatenbank automatisch holen
+    katalog.apply()
     # Beim ersten Start oder nach einem Import-Update (neue Felder) Übungsdatenbank holen
     if not DEV and db.get_setting("wger_import_version") != wger_import.IMPORT_VERSION:
         wger_import.start()

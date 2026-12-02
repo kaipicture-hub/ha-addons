@@ -1,0 +1,2644 @@
+[
+ {
+  "name": "Unterarmstütz (Plank)",
+  "name_en": "Plank",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Bauch"
+  ],
+  "muscles_secondary": [
+   "Seitliche Bauchmuskeln",
+   "Schultern",
+   "Gesäß",
+   "Unterer Rücken"
+  ],
+  "ausgangsposition": "Bauchlage, Unterarme schulterbreit aufgestellt, Ellbogen direkt unter den Schultern, Zehenspitzen aufgestellt.",
+  "schritte": [
+   "Bauch und Gesäß anspannen, als würdest du den Bauchnabel leicht Richtung Wirbelsäule ziehen.",
+   "Körper vom Boden abheben, bis Kopf, Schultern, Becken und Fersen eine gerade Linie bilden.",
+   "Blick zum Boden, Nacken lang lassen, Schulterblätter aktiv vom Boden wegdrücken.",
+   "Position 20–45 Sekunden halten, ohne dass das Becken absinkt oder nach oben wandert.",
+   "Kontrolliert ablegen und kurz pausieren."
+  ],
+  "fehler": [
+   "Hohlkreuz durch absinkende Hüfte",
+   "Gesäß zu hoch (Dach-Form) – nimmt die Spannung aus dem Bauch",
+   "Luft anhalten"
+  ],
+  "atmung": "Ruhig und gleichmäßig weiteratmen, Spannung beim Ausatmen bewusst verstärken.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Knie sind gestreckt und unbelastet. Einstieg: Knie zuerst auf weicher Unterlage ablegen und dann einzeln strecken; bei Druckschmerz die Knie nie direkt auf hartem Boden abstützen.",
+  "wger_id": 458,
+  "wger_bilder": 9,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "utkb",
+    "quelle": "wger.de Übung 458 (https://wger.de/exercise/458/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=SOScR90A3mM",
+  "video_kanal": "Get Shaped - Personal Training",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/458/view",
+   "https://www.youtube.com/watch?v=SOScR90A3mM"
+  ]
+ },
+ {
+  "name": "Seitstütz (Side Plank)",
+  "name_en": "Side Plank",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Seitliche Bauchmuskeln"
+  ],
+  "muscles_secondary": [
+   "Bauch",
+   "Gesäß",
+   "Schultern"
+  ],
+  "ausgangsposition": "Seitlage, Unterarm unter der Schulter, Beine gestreckt übereinander (Erleichterung: unteres Knie gebeugt ablegen).",
+  "schritte": [
+   "Rumpf anspannen und die Hüfte vom Boden abheben.",
+   "Kopf, Brustbein, Becken und Füße bilden eine gerade Linie.",
+   "Obere Hand in die Hüfte oder zur Decke strecken.",
+   "15–40 Sekunden halten, dann kontrolliert absetzen und Seite wechseln."
+  ],
+  "fehler": [
+   "Hüfte sackt ab",
+   "Oberkörper kippt nach vorn oder hinten",
+   "Schulter fällt Richtung Ohr – Stützschulter aktiv wegdrücken"
+  ],
+  "atmung": "Gleichmäßig weiteratmen, nicht pressen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebeugung unter Last. Bei der erleichterten Variante liegt das Knie seitlich auf – weiche Matte verwenden, falls die Außenseite des Knies drückt.",
+  "wger_id": 580,
+  "wger_bilder": 0,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0113-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0113 „Side Plank“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0113-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0113 „Side Plank“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=N1kRVuKMWkY",
+  "video_kanal": "behandeln.de",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/580/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=N1kRVuKMWkY"
+  ]
+ },
+ {
+  "name": "Dead Bug (Toter Käfer)",
+  "name_en": "Dead Bug",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Bauch"
+  ],
+  "muscles_secondary": [
+   "Seitliche Bauchmuskeln"
+  ],
+  "ausgangsposition": "Rückenlage, Arme senkrecht zur Decke, Hüfte und Knie ca. 90° gebeugt (Unterschenkel parallel zum Boden), Lendenwirbelsäule flach am Boden.",
+  "schritte": [
+   "Bauch anspannen, sodass der untere Rücken den Boden nicht verlässt.",
+   "Gleichzeitig einen Arm nach hinten über den Kopf und das gegenüberliegende Bein nach vorn strecken.",
+   "Nur so weit absenken, wie der untere Rücken flach bleibt.",
+   "Langsam zurück in die Ausgangsposition und Seite wechseln.",
+   "6–10 Wiederholungen pro Seite."
+  ],
+  "fehler": [
+   "Hohlkreuz beim Strecken",
+   "Zu schnelles, schwungvolles Ausführen",
+   "Kopf und Nacken angespannt vom Boden heben"
+  ],
+  "atmung": "Beim Strecken ausatmen, beim Zurückführen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Das Bein bewegt sich ohne Last und ohne Bodenkontakt. Ist die 90°-Beugung unangenehm, das Knie etwas weiter öffnen oder das Bein nur leicht anheben statt ganz zu strecken.",
+  "wger_id": 178,
+  "wger_bilder": 0,
+  "wger_video": false,
+  "bilder": [],
+  "video_url": "https://www.youtube.com/watch?v=WHmEHsyUlX0",
+  "video_kanal": "innoVit",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/178/view",
+   "https://www.youtube.com/watch?v=WHmEHsyUlX0"
+  ]
+ },
+ {
+  "name": "Bird Dog (Vierfüßlerstand diagonal)",
+  "name_en": "Bird Dog",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Bauch",
+   "Unterer Rücken"
+  ],
+  "muscles_secondary": [
+   "Gesäß",
+   "Schultern"
+  ],
+  "ausgangsposition": "Vierfüßlerstand: Hände unter den Schultern, Knie unter den Hüften, Rücken neutral.",
+  "schritte": [
+   "Rumpf anspannen, Becken stabil halten.",
+   "Einen Arm nach vorn und das gegenüberliegende Bein nach hinten strecken, bis beide etwa waagerecht sind.",
+   "1–2 Sekunden halten, ohne dass das Becken kippt.",
+   "Kontrolliert zurückführen und Seite wechseln."
+  ],
+  "fehler": [
+   "Bein zu hoch heben und dabei ins Hohlkreuz gehen",
+   "Becken dreht zur Seite auf",
+   "Hektisches Wechseln ohne Halten"
+  ],
+  "atmung": "Beim Strecken ausatmen, beim Zurückführen einatmen.",
+  "knie": "vorsicht",
+  "knie_hinweis": "Das Standbein-Knie trägt Körpergewicht im Knien. Bei Arthrose dickes Polster (gefaltete Matte, Kissen) unter die Knie legen; schmerzt das Knien trotzdem, auf Dead Bug ausweichen.",
+  "wger_id": 1572,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/1572/3d14e761-a73d-49da-8804-f3016a7573ff.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Settebello",
+    "quelle": "wger.de Übung 1572 (https://wger.de/exercise/1572/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=NdIxQGpGvWA",
+  "video_kanal": "Atrius Health (Physical Therapy)",
+  "video_sprache": "en",
+  "quellen": [
+   "https://wger.de/exercise/1572/view",
+   "https://www.youtube.com/watch?v=NdIxQGpGvWA"
+  ]
+ },
+ {
+  "name": "Crunch",
+  "name_en": "Crunch",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Bauch"
+  ],
+  "muscles_secondary": [
+   "Seitliche Bauchmuskeln"
+  ],
+  "ausgangsposition": "Rückenlage, Füße hüftbreit aufgestellt, Fingerspitzen locker an den Schläfen oder Arme vor der Brust gekreuzt.",
+  "schritte": [
+   "Bauch anspannen und den unteren Rücken leicht in den Boden drücken.",
+   "Kopf, Schultern und Schulterblätter langsam einrollen, Blick schräg nach oben.",
+   "Oben kurz halten – der untere Rücken bleibt am Boden.",
+   "Langsam wieder abrollen, ohne den Kopf ganz abzulegen."
+  ],
+  "fehler": [
+   "Am Kopf ziehen",
+   "Schwung holen und mit dem ganzen Oberkörper hochkommen (Sit-up)",
+   "Kinn auf die Brust pressen"
+  ],
+  "atmung": "Beim Einrollen ausatmen, beim Abrollen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Die Knie sind nur aufgestellt. Ist die Beugung unangenehm, die Füße weiter vom Gesäß weg stellen; der rechte Fuß kann dabei flach und locker bleiben.",
+  "wger_id": 167,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0291-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0291 „Crunches“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0291-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0291 „Crunches“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=7AvOcAtuwSQ",
+  "video_kanal": "YES Coach",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/167/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=7AvOcAtuwSQ"
+  ]
+ },
+ {
+  "name": "Reverse Crunch (Beckenheben liegend)",
+  "name_en": "Reverse Crunch",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Bauch"
+  ],
+  "muscles_secondary": [
+   "Seitliche Bauchmuskeln"
+  ],
+  "ausgangsposition": "Rückenlage, Arme neben dem Körper, Beine angehoben, Hüfte und Knie gebeugt.",
+  "schritte": [
+   "Bauch anspannen, Arme leicht in den Boden drücken.",
+   "Knie Richtung Brust ziehen und dabei das Becken ein Stück vom Boden einrollen.",
+   "Oben kurz halten.",
+   "Becken Wirbel für Wirbel langsam ablegen, Füße nicht ganz absetzen."
+  ],
+  "fehler": [
+   "Mit Schwung aus den Beinen arbeiten",
+   "Beine zu weit absenken und ins Hohlkreuz fallen",
+   "Nacken anspannen"
+  ],
+  "atmung": "Beim Einrollen ausatmen, beim Ablegen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Kniewinkel frei wählbar: ist die starke Beugung unangenehm, die Knie weiter öffnen (ca. 90°). Das Knie trägt keine Last.",
+  "wger_id": 1772,
+  "wger_bilder": 0,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0287-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0287 „Bent Knee Hip Raise“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0287-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0287 „Bent Knee Hip Raise“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/1772/view",
+   "https://github.com/everkinetic/data"
+  ]
+ },
+ {
+  "name": "Pallof Press (Anti-Rotation)",
+  "name_en": "Pallof Press",
+  "category": "Bauch",
+  "orte": [
+   "Studio",
+   "Zuhause",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Kabelzug",
+   "Widerstandsband"
+  ],
+  "muscles": [
+   "Seitliche Bauchmuskeln",
+   "Bauch"
+  ],
+  "muscles_secondary": [
+   "Schultern",
+   "Gesäß"
+  ],
+  "ausgangsposition": "Seitlich zum Kabelzug (Rolle auf Brusthöhe) oder zum fest verankerten Band stehen, Griff mit beiden Händen vor dem Brustbein, Füße hüftbreit, Knie leicht gebeugt.",
+  "schritte": [
+   "Rumpf und Gesäß anspannen, Schultern tief.",
+   "Arme langsam gerade nach vorn strecken – der Zug will dich zur Seite drehen, du hältst dagegen.",
+   "2 Sekunden in Streckung halten.",
+   "Kontrolliert zur Brust zurückführen; nach dem Satz Seite wechseln."
+  ],
+  "fehler": [
+   "Oberkörper dreht mit dem Zug mit",
+   "Zu viel Gewicht, sodass man ausweicht",
+   "Schultern hochziehen"
+  ],
+  "atmung": "Beim Wegdrücken ausatmen, beim Zurückführen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Stand mit leicht gebeugten Knien, keine Kniebewegung. Alternativ im Sitzen auf einer Bank oder im halben Kniestand mit Polster ausführbar.",
+  "wger_id": 1194,
+  "wger_bilder": 3,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/1194/074e1766-4208-4a67-a211-9721772d99b0.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "prevail90",
+    "quelle": "wger.de Übung 1194 (https://wger.de/exercise/1194/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=TyknsCFvJNQ",
+  "video_kanal": "Fitness Einfach Erklärt",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1194/view",
+   "https://www.youtube.com/watch?v=TyknsCFvJNQ"
+  ]
+ },
+ {
+  "name": "Bauchroller kniend (Ab Wheel Rollout)",
+  "name_en": "Ab Wheel Rollout (kneeling)",
+  "category": "Bauch",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Bauchroller",
+   "Matte"
+  ],
+  "muscles": [
+   "Bauch"
+  ],
+  "muscles_secondary": [
+   "Seitliche Bauchmuskeln",
+   "Latissimus",
+   "Schultern",
+   "Sägemuskel"
+  ],
+  "ausgangsposition": "Kniestand auf dicker Unterlage, Hände am Bauchroller unter den Schultern, Rücken leicht rund, Bauch fest.",
+  "schritte": [
+   "Bauch und Gesäß anspannen.",
+   "Roller langsam nach vorn rollen, Hüfte bewegt sich mit nach vorn.",
+   "Nur so weit rollen, wie der Rücken nicht durchhängt.",
+   "Mit Bauchkraft (nicht aus den Armen) zurückrollen."
+  ],
+  "fehler": [
+   "Hohlkreuz am Umkehrpunkt",
+   "Zu weite Strecke zu früh",
+   "Hüfte bleibt hinten und die Bewegung kommt nur aus den Schultern"
+  ],
+  "atmung": "Beim Ausrollen einatmen, beim Zurückrollen ausatmen.",
+  "knie": "vorsicht",
+  "knie_hinweis": "Kniestand belastet die Kniescheibe direkt. Nur mit dickem Polster und schmerzfrei; bei Arthrose-Beschwerden stattdessen Plank oder Dead Bug wählen.",
+  "wger_id": 1573,
+  "wger_bilder": 3,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0286-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0286 „Ab Rollout on Knees with Barbell“) – Variante mit Langhantel statt Rad",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0286-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0286 „Ab Rollout on Knees with Barbell“) – Variante mit Langhantel statt Rad",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/1573/a9ab402b-61ef-4d60-b91a-df52bf7f41a9.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "wger.de-Community (kein Autor angegeben)",
+    "quelle": "wger.de Übung 1573 (https://wger.de/exercise/1573/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=OJIWMlLa38Q",
+  "video_kanal": "Donato Nardizzi",
+  "video_sprache": "en",
+  "quellen": [
+   "https://wger.de/exercise/1573/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=OJIWMlLa38Q"
+  ]
+ },
+ {
+  "name": "Liegestütz",
+  "name_en": "Push-Up",
+  "category": "Brust",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht"
+  ],
+  "muscles": [
+   "Brust"
+  ],
+  "muscles_secondary": [
+   "Trizeps",
+   "Schultern",
+   "Bauch"
+  ],
+  "ausgangsposition": "Hände etwas breiter als schulterbreit, Arme gestreckt, Körper als gerade Linie auf Händen und Zehen. Leichtere Variante: Hände erhöht auf Bank, Bett oder Tisch.",
+  "schritte": [
+   "Bauch und Gesäß anspannen.",
+   "Ellbogen in ca. 45° zum Körper beugen und die Brust kontrolliert Richtung Boden senken.",
+   "Kurz vor dem Boden umkehren.",
+   "Kraftvoll hochdrücken, ohne dass die Hüfte durchhängt."
+  ],
+  "fehler": [
+   "Hüfte sackt ab oder ragt hoch",
+   "Ellbogen weit seitlich abgespreizt (90°)",
+   "Halbe Wiederholungen ohne Kontrolle"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Hochdrücken ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Knie gestreckt, keine Belastung. Die oft empfohlene Knie-Liegestütz-Variante ist bei Arthrose wegen des Kniedrucks ungünstig – besser Hände erhöht abstützen (Bank, Tisch, Wand).",
+  "wger_id": 1551,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0077-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0077 „Push Up: Body Weight“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0077-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0077 „Push Up: Body Weight“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=b_IRgXQ4p7o",
+  "video_kanal": "uebungenzuhause",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1551/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=b_IRgXQ4p7o"
+  ]
+ },
+ {
+  "name": "Kurzhantel-Bankdrücken",
+  "name_en": "Dumbbell Bench Press",
+  "category": "Brust",
+  "orte": [
+   "Studio",
+   "Zuhause"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Brust"
+  ],
+  "muscles_secondary": [
+   "Trizeps",
+   "Schultern"
+  ],
+  "ausgangsposition": "Rückenlage auf Flachbank, Füße fest am Boden, Kurzhanteln über der Brust, Handflächen Richtung Füße, Schulterblätter zusammen und tief.",
+  "schritte": [
+   "Hanteln kontrolliert seitlich neben die Brust senken, Ellbogen ca. 45–60° zum Körper.",
+   "Am tiefsten Punkt (Unterarme senkrecht) kurz stabilisieren.",
+   "Hanteln in einem leichten Bogen nach oben drücken, bis die Arme fast gestreckt sind.",
+   "Schulterblätter bleiben während des gesamten Satzes auf der Bank fixiert."
+  ],
+  "fehler": [
+   "Schultern rollen nach vorn",
+   "Hanteln fallen unkontrolliert nach unten",
+   "Starkes Hohlkreuz mit abhebendem Gesäß"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Drücken ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Füße so aufstellen, dass der Kniewinkel angenehm ist (eher >90°). Beim Hinlegen und Aufrichten die Hanteln auf den Oberschenkeln ablegen, nicht mit den Knien hochstoßen. Bei Beschwerden Füße auf die Bank stellen.",
+  "wger_id": 75,
+  "wger_bilder": 3,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0055-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0055 „Bench Press: Dumbbell“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0055-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0055 „Bench Press: Dumbbell“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=T16mkUek5vQ",
+  "video_kanal": "Trainingslab",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/75/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=T16mkUek5vQ"
+  ]
+ },
+ {
+  "name": "Kurzhantel-Schrägbankdrücken",
+  "name_en": "Incline Dumbbell Press",
+  "category": "Brust",
+  "orte": [
+   "Studio",
+   "Zuhause"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Brust"
+  ],
+  "muscles_secondary": [
+   "Schultern",
+   "Trizeps"
+  ],
+  "ausgangsposition": "Bank auf 30–45° einstellen, Rücken anlehnen, Füße fest am Boden, Hanteln über der oberen Brust.",
+  "schritte": [
+   "Schulterblätter zusammen und tief ziehen.",
+   "Hanteln kontrolliert seitlich neben die obere Brust senken.",
+   "Unterarme bleiben senkrecht, Ellbogen leicht unter Schulterhöhe.",
+   "Hanteln nach oben drücken, bis sie sich fast über der Brust treffen."
+  ],
+  "fehler": [
+   "Bank zu steil (dann wird es Schulterdrücken)",
+   "Ellbogen zu weit nach außen",
+   "Gesäß hebt von der Bank ab"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Drücken ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebelastung. Auf- und Absteigen ruhig, Hanteln nicht mit Kniestoß in Position bringen.",
+  "wger_id": 537,
+  "wger_bilder": 4,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0061-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0061 „Bench Press: Dumbbell (Incline)“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0061-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0061 „Bench Press: Dumbbell (Incline)“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/537/9f3c7817-3e3d-417d-8b08-2c0a1aa5fe03.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "erikocobra",
+    "quelle": "wger.de Übung 537 (https://wger.de/exercise/537/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=ADlmJAE8EV4",
+  "video_kanal": "Trainingslab",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/537/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=ADlmJAE8EV4"
+  ]
+ },
+ {
+  "name": "Brustpresse (Maschine)",
+  "name_en": "Machine Chest Press",
+  "category": "Brust",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Maschine"
+  ],
+  "muscles": [
+   "Brust"
+  ],
+  "muscles_secondary": [
+   "Trizeps",
+   "Schultern"
+  ],
+  "ausgangsposition": "Sitz so einstellen, dass die Griffe auf Höhe der mittleren Brust liegen, Rücken am Polster, Füße flach am Boden.",
+  "schritte": [
+   "Griffe fassen, Schulterblätter nach hinten-unten ziehen.",
+   "Griffe nach vorn drücken, bis die Arme fast gestreckt sind (Ellbogen nicht durchdrücken).",
+   "Kurz halten.",
+   "Langsam zurückführen, bis eine leichte Dehnung in der Brust spürbar ist – Gewicht nicht ablegen."
+  ],
+  "fehler": [
+   "Sitz zu tief/hoch – Griffe auf Schulter- oder Bauchhöhe",
+   "Schultern lösen sich vom Polster",
+   "Gewicht knallt zurück in den Stapel"
+  ],
+  "atmung": "Beim Drücken ausatmen, beim Zurückführen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Sitzend ohne Kniebelastung; ideal, wenn an einem Tag mit gereiztem Knie trotzdem trainiert werden soll.",
+  "wger_id": 129,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0066-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0066 „Bench Press: Machine“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0066-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0066 „Bench Press: Machine“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/129/b263c968-e067-4750-916a-d8758a7df23e.webp",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "roneydya",
+    "quelle": "wger.de Übung 129 (https://wger.de/exercise/129/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/129/view",
+   "https://github.com/everkinetic/data"
+  ]
+ },
+ {
+  "name": "Kabelzug-Crossover (Fliegende am Kabel)",
+  "name_en": "Cable Crossover",
+  "category": "Brust",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Kabelzug"
+  ],
+  "muscles": [
+   "Brust"
+  ],
+  "muscles_secondary": [
+   "Schultern"
+  ],
+  "ausgangsposition": "Mittig zwischen zwei oberen Kabelrollen stehen, je einen Griff in der Hand, leichter Schrittstand, Oberkörper minimal nach vorn geneigt, Ellbogen leicht gebeugt.",
+  "schritte": [
+   "Brust heraus, Schultern tief.",
+   "Griffe in einem weiten Bogen nach vorn-unten vor dem Körper zusammenführen.",
+   "Brust in der Endposition 1 Sekunde anspannen.",
+   "Kontrolliert in den Bogen zurück öffnen, bis eine leichte Dehnung spürbar ist."
+  ],
+  "fehler": [
+   "Arme beugen und strecken (wird zum Drücken)",
+   "Zu viel Gewicht und Schwung aus dem Oberkörper",
+   "Schultern ziehen nach vorn/oben"
+  ],
+  "atmung": "Beim Zusammenführen ausatmen, beim Öffnen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Nur ein kurzer, bequemer Schrittstand nötig, kein tiefer Ausfallschritt. Alternativ an einer Seite sitzend auf einer Bank (Kabel-Fliegende sitzend).",
+  "wger_id": 323,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0048-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0048 „Cable Crossover“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0048-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0048 „Cable Crossover“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/323/view",
+   "https://github.com/everkinetic/data"
+  ]
+ },
+ {
+  "name": "Latzug eng (V-Griff)",
+  "name_en": "Close-Grip Lat Pulldown",
+  "category": "Rücken",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Kabelzug",
+   "Maschine"
+  ],
+  "muscles": [
+   "Latissimus"
+  ],
+  "muscles_secondary": [
+   "Bizeps",
+   "Trapez",
+   "Oberarm (Brachialis)"
+  ],
+  "ausgangsposition": "Am Latzug sitzen, Oberschenkel unter den Polstern fixiert, V-Griff mit gestreckten Armen über dem Kopf fassen, Oberkörper minimal nach hinten geneigt.",
+  "schritte": [
+   "Schultern zuerst nach unten ziehen (Schulterblätter senken).",
+   "Griff zur oberen Brust ziehen, Ellbogen zeigen nach unten.",
+   "Unten kurz halten, Brust Richtung Griff.",
+   "Kontrolliert nach oben führen, bis die Arme gestreckt sind und der Latissimus leicht gedehnt ist."
+  ],
+  "fehler": [
+   "Mit dem Oberkörper weit nach hinten schwingen",
+   "Schultern Richtung Ohren hochziehen",
+   "Nur aus den Armen ziehen"
+  ],
+  "atmung": "Beim Ziehen ausatmen, beim Zurückführen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Sitzend; Knie-Polster so einstellen, dass die Oberschenkel nur leicht fixiert sind und kein Druck auf die Kniescheibe entsteht.",
+  "wger_id": 158,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0096-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0096 „Pull Down: V Bar “)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0096-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0096 „Pull Down: V Bar “)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/158/0d51a0f2-622f-434b-beb8-1a003c54712a.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Franpol",
+    "quelle": "wger.de Übung 158 (https://wger.de/exercise/158/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=JUruRn5Y6Zc",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/158/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=JUruRn5Y6Zc"
+  ]
+ },
+ {
+  "name": "Rudern sitzend am Kabelzug",
+  "name_en": "Seated Cable Row",
+  "category": "Rücken",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Kabelzug"
+  ],
+  "muscles": [
+   "Latissimus",
+   "Trapez"
+  ],
+  "muscles_secondary": [
+   "Bizeps",
+   "Schultern",
+   "Unterer Rücken"
+  ],
+  "ausgangsposition": "Aufrecht sitzen, Füße auf der Fußplatte, Knie leicht gebeugt, enger Griff mit gestreckten Armen, Rücken gerade.",
+  "schritte": [
+   "Brust heraus, Schultern tief.",
+   "Griff zum Bauchnabel ziehen, Ellbogen eng am Körper nach hinten.",
+   "Schulterblätter am Ende zusammenziehen und kurz halten.",
+   "Arme kontrolliert strecken, Schultern dürfen leicht nach vorn gleiten, der Rücken bleibt gerade."
+  ],
+  "fehler": [
+   "Mit dem Oberkörper vor und zurück schaukeln",
+   "Runder Rücken beim Zurückführen",
+   "Schultern hochziehen"
+  ],
+  "atmung": "Beim Ziehen ausatmen, beim Strecken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Knie dürfen deutlich gestreckter sein als üblich – Füße so auf der Platte platzieren, dass weder Knie noch der eingeschränkte rechte Fuß in eine starke Beugung müssen.",
+  "wger_id": 1117,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0025-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0025 „Seated Cable Rows“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0025-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0025 „Seated Cable Rows“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=bq0Siy5s5WY",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1117/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=bq0Siy5s5WY"
+  ]
+ },
+ {
+  "name": "Einarmiges Kurzhantelrudern",
+  "name_en": "One-Arm Dumbbell Row",
+  "category": "Rücken",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Latissimus"
+  ],
+  "muscles_secondary": [
+   "Trapez",
+   "Bizeps",
+   "Schultern"
+  ],
+  "ausgangsposition": "Eine Hand auf Bank oder stabilen Stuhl abstützen, Oberkörper fast waagerecht, Rücken gerade, Hantel hängt mit gestrecktem Arm unter der Schulter. Beide Füße stehen am Boden (kein Knie auf der Bank).",
+  "schritte": [
+   "Bauch fest, Schulter der Zugseite tief.",
+   "Hantel Richtung Hüfte ziehen, Ellbogen streift am Körper entlang.",
+   "Oben das Schulterblatt zur Wirbelsäule ziehen und kurz halten.",
+   "Langsam ablassen, bis der Arm gestreckt ist."
+  ],
+  "fehler": [
+   "Oberkörper dreht beim Ziehen auf",
+   "Runder Rücken",
+   "Hantel zur Brust statt zur Hüfte ziehen"
+  ],
+  "atmung": "Beim Ziehen ausatmen, beim Ablassen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Die klassische Variante mit Knie auf der Bank vermeiden; stattdessen im Schrittstand mit beiden Füßen am Boden und Hand auf der Bank arbeiten – Knie nur leicht gebeugt.",
+  "wger_id": 81,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/81/a751a438-ae2d-4751-8d61-cef0e9292174.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Franpol",
+    "quelle": "wger.de Übung 81 (https://wger.de/exercise/81/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Ccs4xNjkxdA",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/81/view",
+   "https://www.youtube.com/watch?v=Ccs4xNjkxdA"
+  ]
+ },
+ {
+  "name": "Umgekehrtes Rudern (Inverted Row / Tischrudern)",
+  "name_en": "Inverted Row",
+  "category": "Rücken",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Langhantel"
+  ],
+  "muscles": [
+   "Latissimus",
+   "Trapez"
+  ],
+  "muscles_secondary": [
+   "Bizeps",
+   "Schultern",
+   "Bauch"
+  ],
+  "ausgangsposition": "Unter einer hüfthohen Stange (Multipresse, Langhantel im Rack, Schlingentrainer oder stabiler Tisch) liegen, Stange schulterbreit greifen, Körper gestreckt, Fersen am Boden.",
+  "schritte": [
+   "Körperspannung aufbauen – Körper bleibt ein Brett.",
+   "Brust zur Stange ziehen, Ellbogen ca. 45° vom Körper.",
+   "Oben Schulterblätter zusammenziehen.",
+   "Kontrolliert absenken, bis die Arme gestreckt sind."
+  ],
+  "fehler": [
+   "Hüfte hängt durch",
+   "Kinn zur Stange recken",
+   "Ungesicherter Tisch oder Stuhl"
+  ],
+  "atmung": "Beim Hochziehen ausatmen, beim Absenken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Mit gestreckten Beinen (nur Fersen am Boden) keine Kniebelastung. Leichter wird es durch steileren Körperwinkel, nicht durch Anwinkeln der Knie.",
+  "wger_id": 1198,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0086-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0086 „Body Row“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0086-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0086 „Body Row“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/1198/864906ac-4ac7-4e52-a886-c6bb97950a9f.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Gavru",
+    "quelle": "wger.de Übung 1198 (https://wger.de/exercise/1198/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=mcRwOlbsISw",
+  "video_kanal": "iMpuls",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1198/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=mcRwOlbsISw"
+  ]
+ },
+ {
+  "name": "Klimmzug (assistiert: Maschine oder Band)",
+  "name_en": "Pull-Up (assisted)",
+  "category": "Rücken",
+  "orte": [
+   "Studio",
+   "Zuhause"
+  ],
+  "equipment": [
+   "Klimmzugstange",
+   "Maschine",
+   "Widerstandsband"
+  ],
+  "muscles": [
+   "Latissimus"
+  ],
+  "muscles_secondary": [
+   "Bizeps",
+   "Trapez",
+   "Oberarm (Brachialis)"
+  ],
+  "ausgangsposition": "An der Stange hängen, Griff etwas breiter als schulterbreit, Arme gestreckt. Assistiert: Knie bzw. Füße auf dem Polster der Klimmzugmaschine oder Fuß in einer Bandschlaufe.",
+  "schritte": [
+   "Schultern aktiv nach unten ziehen (aus dem passiven Hang).",
+   "Brust Richtung Stange ziehen, bis das Kinn über der Stange ist.",
+   "Oben kurz halten.",
+   "Langsam (2–3 Sekunden) in den gestreckten Hang zurück."
+  ],
+  "fehler": [
+   "Schwung mit den Beinen (Kipping)",
+   "Halbe Wiederholungen",
+   "Unkontrolliertes Fallenlassen am Ende"
+  ],
+  "atmung": "Beim Hochziehen ausatmen, beim Ablassen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Wichtig: Nie von der Stange abspringen – über Kasten/Stufe auf- und absteigen. An der Klimmzugmaschine lieber Variante mit Fußplattform statt Kniepolster wählen, wenn das Knien drückt.",
+  "wger_id": 475,
+  "wger_bilder": 1,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0087-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0087 „Pull Ups“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0087-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0087 „Pull Ups“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/475/b0554016-16fd-4dbe-be47-a2a17d16ae0e.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Imobard",
+    "quelle": "wger.de Übung 475 (https://wger.de/exercise/475/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=-ocPaR4lV2c",
+  "video_kanal": "balance Flensburg",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/475/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=-ocPaR4lV2c"
+  ]
+ },
+ {
+  "name": "Rückenstrecken (Hyperextension)",
+  "name_en": "Back Extension / Hyperextension",
+  "category": "Rücken",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Maschine"
+  ],
+  "muscles": [
+   "Unterer Rücken"
+  ],
+  "muscles_secondary": [
+   "Gesäß",
+   "Beinbeuger"
+  ],
+  "ausgangsposition": "Auf der 45°- oder 90°-Hyperextensionbank, Hüftknochen knapp über dem Polster, Fersen unter der Fußrolle, Arme vor der Brust gekreuzt.",
+  "schritte": [
+   "Oberkörper mit geradem Rücken aus der Hüfte nach unten beugen.",
+   "Gesäß anspannen und den Oberkörper wieder anheben.",
+   "Oben stoppen, wenn Körper und Beine eine Linie bilden.",
+   "Kontrolliert wieder absenken."
+  ],
+  "fehler": [
+   "Überstrecken über die Linie hinaus (Hohlkreuz)",
+   "Schwungvolles Hochreißen",
+   "Polster zu hoch – blockiert die Hüftbeugung"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Aufrichten ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Knie sind gestreckt und liegen am Polster an. Falls die Kniescheibe auf das Polster drückt, Polster höher einstellen oder Handtuch unterlegen. Zuhause-Alternative: Superman.",
+  "wger_id": 301,
+  "wger_bilder": 3,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0103-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0103 „Hyperextensions“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0103-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0103 „Hyperextensions“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Hn1-8C3k19Q",
+  "video_kanal": "mhsports",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/301/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=Hn1-8C3k19Q"
+  ]
+ },
+ {
+  "name": "Superman (Rückenstrecken am Boden)",
+  "name_en": "Superman",
+  "category": "Rücken",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Unterer Rücken"
+  ],
+  "muscles_secondary": [
+   "Gesäß",
+   "Trapez",
+   "Schultern"
+  ],
+  "ausgangsposition": "Bauchlage, Arme nach vorn gestreckt, Beine lang, Stirn über dem Boden, Blick nach unten.",
+  "schritte": [
+   "Gesäß und Bauch leicht anspannen.",
+   "Arme, Brust und Beine gleichzeitig wenige Zentimeter anheben.",
+   "2–3 Sekunden halten.",
+   "Langsam ablegen. Leichtere Variante: nur Arme oder diagonal Arm und Bein."
+  ],
+  "fehler": [
+   "Kopf in den Nacken legen",
+   "Zu hohes Anheben mit starkem Hohlkreuz",
+   "Schwungvolles Wippen"
+  ],
+  "atmung": "Beim Anheben ausatmen, beim Ablegen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Beine gestreckt. Wenn die Kniescheiben auf hartem Boden drücken, dünnes Kissen unter die Oberschenkel direkt oberhalb der Knie legen.",
+  "wger_id": 636,
+  "wger_bilder": 0,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0105-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0105 „Supermans“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0105-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0105 „Supermans“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=nlpt05LngSc",
+  "video_kanal": "YES Coach",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/636/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=nlpt05LngSc"
+  ]
+ },
+ {
+  "name": "Kurzhantel-Schulterdrücken sitzend",
+  "name_en": "Seated Dumbbell Shoulder Press",
+  "category": "Schultern",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Schultern"
+  ],
+  "muscles_secondary": [
+   "Trizeps",
+   "Trapez"
+  ],
+  "ausgangsposition": "Auf Bank mit (fast) senkrechter Lehne sitzen, Hanteln auf Schulterhöhe, Handflächen nach vorn oder leicht zueinander, Ellbogen etwas vor dem Körper.",
+  "schritte": [
+   "Bauch fest, unterer Rücken an der Lehne.",
+   "Hanteln nach oben drücken, bis die Arme fast gestreckt sind.",
+   "Oben nicht aneinanderschlagen.",
+   "Kontrolliert zurück auf Kinn-/Schulterhöhe senken."
+  ],
+  "fehler": [
+   "Hohlkreuz beim Drücken",
+   "Ellbogen ganz seitlich (Schulter-Engpass)",
+   "Zu tiefes oder zu schnelles Absenken"
+  ],
+  "atmung": "Beim Drücken ausatmen, beim Absenken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Sitzend ohne Kniebelastung. Im Stehen ebenfalls möglich; dann Knie locker, nicht durchgedrückt.",
+  "wger_id": 567,
+  "wger_bilder": 2,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/123/dumbbell-shoulder-press-large-1.png",
+    "lizenz": "CC-BY-SA 3.0",
+    "urheber": "Everkinetic",
+    "quelle": "wger.de Übung 567 (https://wger.de/exercise/567/view) – Everkinetic-Grafik",
+    "position": "start"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/123/dumbbell-shoulder-press-large-2.png",
+    "lizenz": "CC-BY-SA 3.0",
+    "urheber": "Everkinetic",
+    "quelle": "wger.de Übung 567 (https://wger.de/exercise/567/view) – Everkinetic-Grafik",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=VbFERsGRgGM",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/567/view",
+   "https://www.youtube.com/watch?v=VbFERsGRgGM"
+  ]
+ },
+ {
+  "name": "Seitheben mit Kurzhanteln",
+  "name_en": "Dumbbell Lateral Raise",
+  "category": "Schultern",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel"
+  ],
+  "muscles": [
+   "Schultern"
+  ],
+  "muscles_secondary": [
+   "Trapez"
+  ],
+  "ausgangsposition": "Aufrecht stehen oder sitzen, Hanteln seitlich am Körper, Ellbogen minimal gebeugt.",
+  "schritte": [
+   "Schultern tief halten.",
+   "Arme seitlich bis maximal Schulterhöhe anheben, Ellbogen führen.",
+   "Daumen zeigen leicht nach vorn/oben, kleine Finger nicht höher als Daumen.",
+   "Langsam absenken (ca. 2–3 Sekunden)."
+  ],
+  "fehler": [
+   "Schwung aus dem Oberkörper",
+   "Schultern zu den Ohren ziehen",
+   "Zu schwere Hanteln"
+  ],
+  "atmung": "Beim Heben ausatmen, beim Senken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebelastung; wenn langes Stehen das Knie stört, sitzend auf der Bank ausführen. Unterwegs mit Widerstandsband (unter dem Fuß fixiert) möglich.",
+  "wger_id": 348,
+  "wger_bilder": 2,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0018-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0018 „Lateral Dumbbell Raises“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0018-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0018 „Lateral Dumbbell Raises“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=ryCKdswmaBE",
+  "video_kanal": "Lu-Coaching",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/348/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=ryCKdswmaBE"
+  ]
+ },
+ {
+  "name": "Face Pull (Kabelzug oder Band)",
+  "name_en": "Face Pull",
+  "category": "Schultern",
+  "orte": [
+   "Studio",
+   "Zuhause",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Kabelzug",
+   "Widerstandsband"
+  ],
+  "muscles": [
+   "Schultern",
+   "Trapez"
+  ],
+  "muscles_secondary": [
+   "Latissimus",
+   "Bizeps"
+  ],
+  "ausgangsposition": "Vor dem Kabelzug stehen, Seilgriff auf Stirnhöhe, Arme gestreckt, Daumen zeigen nach hinten. Unterwegs: Band an Tür/Pfosten auf Kopfhöhe befestigen.",
+  "schritte": [
+   "Schulterblätter nach hinten-unten setzen.",
+   "Seil Richtung Gesicht ziehen und die Enden dabei auseinanderziehen.",
+   "Am Ende stehen die Hände neben den Ohren, Ellbogen auf Schulterhöhe (Außenrotation).",
+   "1 Sekunde halten, dann kontrolliert nach vorn strecken."
+  ],
+  "fehler": [
+   "Mit dem Oberkörper nach hinten lehnen",
+   "Ellbogen fallen unter Schulterhöhe",
+   "Zu schweres Gewicht – Bewegung wird zum Rudern"
+  ],
+  "atmung": "Beim Ziehen ausatmen, beim Strecken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Stand mit lockeren Knien; alternativ sitzend auf einer Bank vor dem Kabelzug.",
+  "wger_id": 222,
+  "wger_bilder": 0,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/1732/d13b9adb-968e-4f73-95e6-b16690bcf616.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "54str",
+    "quelle": "wger.de Übung 1732 (https://wger.de/exercise/1732/view) – Band-Variante (wger 1732)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/222/view"
+  ]
+ },
+ {
+  "name": "Reverse Fly auf der Schrägbank",
+  "name_en": "Incline Bench Reverse Fly",
+  "category": "Schultern",
+  "orte": [
+   "Studio",
+   "Zuhause"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Schultern"
+  ],
+  "muscles_secondary": [
+   "Trapez"
+  ],
+  "ausgangsposition": "Bauchlings auf eine Schrägbank (ca. 30–45°) legen, Brust auf dem Polster, Hanteln hängen senkrecht nach unten, Ellbogen leicht gebeugt.",
+  "schritte": [
+   "Schultern tief, Nacken lang.",
+   "Arme in einem Bogen seitlich bis auf Schulterhöhe anheben.",
+   "Schulterblätter am Ende leicht zusammenführen.",
+   "Langsam absenken."
+  ],
+  "fehler": [
+   "Kopf in den Nacken",
+   "Ellbogen beugen und rudern statt fliegen",
+   "Schwung aus dem Rumpf"
+  ],
+  "atmung": "Beim Heben ausatmen, beim Senken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Füße stehen am Boden, Knie leicht gebeugt; keine Last auf dem Knie. Die Brustauflage entlastet zusätzlich den unteren Rücken.",
+  "wger_id": 828,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0032-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0032 „Bent Over Rear Deltoid Raise With Head On Bench“) – Variante vorgebeugt mit Kopf auf der Bank",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0032-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0032 „Bent Over Rear Deltoid Raise With Head On Bench“) – Variante vorgebeugt mit Kopf auf der Bank",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/828/2e959dab-f39b-4c7c-9063-eb43064ab5eb.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "cshep442",
+    "quelle": "wger.de Übung 828 (https://wger.de/exercise/828/view)",
+    "position": "einzeln"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/828/abfc7700-fadf-4f2d-ac84-e045e590a2fe.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "cshep442",
+    "quelle": "wger.de Übung 828 (https://wger.de/exercise/828/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=f1C4bwhLPrc",
+  "video_kanal": "GETALPHA",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/828/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=f1C4bwhLPrc"
+  ]
+ },
+ {
+  "name": "Band Pull-Apart",
+  "name_en": "Band Pull-Apart",
+  "category": "Schultern",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Widerstandsband"
+  ],
+  "muscles": [
+   "Schultern",
+   "Trapez"
+  ],
+  "muscles_secondary": [
+   "Latissimus"
+  ],
+  "ausgangsposition": "Aufrecht stehen, Widerstandsband schulterbreit mit gestreckten Armen auf Brusthöhe vor dem Körper halten.",
+  "schritte": [
+   "Schultern tief, Brust leicht heraus.",
+   "Band auseinanderziehen, bis es die Brust berührt – Arme bleiben fast gestreckt.",
+   "Schulterblätter am Ende zusammenziehen und kurz halten.",
+   "Kontrolliert zurückführen."
+  ],
+  "fehler": [
+   "Ins Hohlkreuz ausweichen",
+   "Schultern hochziehen",
+   "Arme stark beugen"
+  ],
+  "atmung": "Beim Auseinanderziehen ausatmen, beim Zurückführen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebelastung. Ideale Hotel-/Pausenübung für die Haltung.",
+  "wger_id": 1380,
+  "wger_bilder": 0,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0020-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0020 „Back Fly's with Exercise Band“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0020-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0020 „Back Fly's with Exercise Band“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/1380/view",
+   "https://github.com/everkinetic/data"
+  ]
+ },
+ {
+  "name": "Bizeps-Curl mit Kurzhanteln",
+  "name_en": "Dumbbell Biceps Curl",
+  "category": "Arme",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel"
+  ],
+  "muscles": [
+   "Bizeps"
+  ],
+  "muscles_secondary": [
+   "Oberarm (Brachialis)"
+  ],
+  "ausgangsposition": "Aufrecht stehen oder sitzen, Hanteln mit gestreckten Armen neben dem Körper, Handflächen nach vorn.",
+  "schritte": [
+   "Ellbogen am Körper fixieren.",
+   "Hanteln durch Beugen im Ellbogen bis auf Schulterhöhe heben.",
+   "Oben Bizeps kurz anspannen.",
+   "Langsam absenken, bis die Arme fast gestreckt sind."
+  ],
+  "fehler": [
+   "Schwung aus dem Rücken",
+   "Ellbogen wandern nach vorn",
+   "Nur halbe Bewegung"
+  ],
+  "atmung": "Beim Beugen ausatmen, beim Absenken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebelastung; bei Bedarf sitzend. Unterwegs mit Widerstandsband unter den Füßen.",
+  "wger_id": 92,
+  "wger_bilder": 2,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0224-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0224 „Biceps Curl: Dumbbell“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0224-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0224 „Biceps Curl: Dumbbell“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=UyYWfZ5ifKg",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/92/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=UyYWfZ5ifKg"
+  ]
+ },
+ {
+  "name": "Hammer-Curl",
+  "name_en": "Hammer Curl",
+  "category": "Arme",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel"
+  ],
+  "muscles": [
+   "Oberarm (Brachialis)",
+   "Bizeps"
+  ],
+  "muscles_secondary": [],
+  "ausgangsposition": "Aufrecht, Hanteln neben dem Körper, Handflächen zeigen zueinander (Neutralgriff).",
+  "schritte": [
+   "Ellbogen am Körper lassen.",
+   "Hanteln im Neutralgriff nach oben beugen.",
+   "Oben kurz halten.",
+   "Kontrolliert absenken."
+  ],
+  "fehler": [
+   "Handgelenk abknicken",
+   "Oberkörper schwingt mit",
+   "Ellbogen nach vorn ziehen"
+  ],
+  "atmung": "Beim Beugen ausatmen, beim Absenken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebelastung.",
+  "wger_id": 272,
+  "wger_bilder": 2,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0227-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0227 „Biceps Curl: Dumbbell (Hammer)“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0227-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0227 „Biceps Curl: Dumbbell (Hammer)“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=p2e3gCZzCUc",
+  "video_kanal": "Your House Fitness",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/272/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=p2e3gCZzCUc"
+  ]
+ },
+ {
+  "name": "Trizepsdrücken am Kabelzug (Seil)",
+  "name_en": "Triceps Rope Pushdown",
+  "category": "Arme",
+  "orte": [
+   "Studio",
+   "Zuhause",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Kabelzug",
+   "Widerstandsband"
+  ],
+  "muscles": [
+   "Trizeps"
+  ],
+  "muscles_secondary": [],
+  "ausgangsposition": "Vor dem oberen Kabelzug stehen, Seil im Neutralgriff, Ellbogen eng am Körper, Unterarme etwa waagerecht. Unterwegs: Band oben an der Tür befestigen.",
+  "schritte": [
+   "Oberarme am Körper fixieren.",
+   "Seil nach unten drücken, bis die Arme gestreckt sind; unten die Seilenden leicht auseinanderziehen.",
+   "Trizeps kurz anspannen.",
+   "Kontrolliert zurück bis knapp über 90° Ellbogenbeugung."
+  ],
+  "fehler": [
+   "Ellbogen wandern nach vorn/hinten",
+   "Mit dem Oberkörper nach vorn lehnen und drücken",
+   "Schultern hochziehen"
+  ],
+  "atmung": "Beim Drücken ausatmen, beim Zurückführen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Stand mit lockeren Knien, keine Belastung.",
+  "wger_id": 1900,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0206-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0206 „Triceps Pushdown: Cable (Rope)“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0206-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0206 „Triceps Pushdown: Cable (Rope)“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/1900/a8243245-8f8f-4e2b-93ca-694d416cb11d.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "nishant0712",
+    "quelle": "wger.de Übung 1900 (https://wger.de/exercise/1900/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=yk6VdVwww5k",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1900/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=yk6VdVwww5k"
+  ]
+ },
+ {
+  "name": "Trizepsstrecken über Kopf mit Kurzhantel",
+  "name_en": "Overhead Dumbbell Triceps Extension",
+  "category": "Arme",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Trizeps"
+  ],
+  "muscles_secondary": [],
+  "ausgangsposition": "Auf Bank mit Lehne sitzen, eine Kurzhantel mit beiden Händen am oberen Hantelteller fassen und mit gestreckten Armen über den Kopf halten.",
+  "schritte": [
+   "Oberarme nah am Kopf halten, Bauch fest.",
+   "Hantel durch Beugen der Ellbogen hinter dem Kopf absenken.",
+   "Bis zu einer deutlichen Dehnung im Trizeps senken.",
+   "Arme wieder strecken, ohne die Ellbogen nach außen zu öffnen."
+  ],
+  "fehler": [
+   "Ellbogen spreizen weit ab",
+   "Hohlkreuz",
+   "Zu schwere Hantel – Kontrollverlust hinter dem Kopf"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Strecken ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Sitzend, keine Kniebelastung.",
+  "wger_id": 1336,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0192-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0192 „Triceps Extension: Dumbbell (Seated, Two Arm)“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0192-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0192 „Triceps Extension: Dumbbell (Seated, Two Arm)“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=uEutsjslIv4",
+  "video_kanal": "muskelpower",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1336/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=uEutsjslIv4"
+  ]
+ },
+ {
+  "name": "Bank-Dips (Trizeps-Dips an der Bank)",
+  "name_en": "Bench Dips",
+  "category": "Arme",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Bank"
+  ],
+  "muscles": [
+   "Trizeps"
+  ],
+  "muscles_secondary": [
+   "Brust",
+   "Schultern"
+  ],
+  "ausgangsposition": "Rücken zur Bank/zum stabilen Stuhl, Hände schulterbreit auf der Kante, Finger nach vorn, Beine nach vorn gestreckt (leichter: Knie gebeugt, Füße näher).",
+  "schritte": [
+   "Gesäß nah an der Bank halten.",
+   "Ellbogen nach hinten beugen und den Körper senken, bis die Oberarme etwa waagerecht sind.",
+   "Nicht tiefer gehen – Schultern bleiben weg von den Ohren.",
+   "Über die Trizeps wieder hochdrücken."
+  ],
+  "fehler": [
+   "Zu tief absenken (Schulterbelastung)",
+   "Ellbogen weit nach außen",
+   "Gesäß wandert weit von der Bank weg"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Hochdrücken ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Mit gestreckten Beinen keine Kniebelastung (Fersen am Boden). Bei der leichteren Variante Knie nicht stärker als ca. 90° beugen. Schultern sind hier der limitierende Faktor, nicht die Knie.",
+  "wger_id": 197,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0162-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0162 „Bench Dips“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0162-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0162 „Bench Dips“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=v5SrNYRhtcA",
+  "video_kanal": "Pduesp",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/197/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=v5SrNYRhtcA"
+  ]
+ },
+ {
+  "name": "Beckenheben (Glute Bridge)",
+  "name_en": "Glute Bridge",
+  "category": "Beine",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Matte"
+  ],
+  "muscles": [
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Unterer Rücken",
+   "Bauch"
+  ],
+  "ausgangsposition": "Rückenlage, Füße hüftbreit aufgestellt, Fersen etwa eine Unterarmlänge vom Gesäß, Arme neben dem Körper.",
+  "schritte": [
+   "Bauch fest, Becken leicht einrollen.",
+   "Über die Fersen drücken und das Becken anheben, bis Knie, Hüfte und Schultern eine Linie bilden.",
+   "Oben das Gesäß 2 Sekunden fest anspannen.",
+   "Langsam Wirbel für Wirbel absenken. Steigerung: einbeinig oder mit Mini-Band über den Knien."
+  ],
+  "fehler": [
+   "Ins Hohlkreuz drücken statt aus dem Gesäß",
+   "Knie fallen nach innen",
+   "Fersen zu nah am Gesäß – starker Kniewinkel"
+  ],
+  "atmung": "Beim Anheben ausatmen, beim Absenken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Sehr gelenkschonende Gesäßübung ohne Stoß und mit frei wählbarem Kniewinkel (eher >90°, Füße weiter weg). Rechter Fuß: Ferse belasten, Zehen dürfen locker bleiben.",
+  "wger_id": 265,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0109-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0109 „Bridging“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0109-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0109 „Bridging“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=R27gxYThmMM",
+  "video_kanal": "YES Coach",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/265/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=R27gxYThmMM"
+  ]
+ },
+ {
+  "name": "Hip Thrust (Kurzhantel/Langhantel, Schultern auf Bank)",
+  "name_en": "Hip Thrust",
+  "category": "Beine",
+  "orte": [
+   "Studio",
+   "Zuhause"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Langhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Oberschenkel vorne"
+  ],
+  "ausgangsposition": "Oberer Rücken (unterhalb der Schulterblätter) an der Bankkante, Füße hüftbreit aufgestellt, Gewicht (Kurzhantel oder gepolsterte Langhantel) auf dem Hüftknochen.",
+  "schritte": [
+   "Kinn leicht zur Brust, Bauch fest.",
+   "Hüfte über die Fersen nach oben drücken, bis der Oberkörper waagerecht ist.",
+   "Oben ist das Schienbein etwa senkrecht (Kniewinkel ca. 90°); Gesäß 1–2 Sekunden anspannen.",
+   "Hüfte kontrolliert absenken."
+  ],
+  "fehler": [
+   "Überstrecken der Lendenwirbelsäule",
+   "Füße zu nah – Belastung wandert auf die Knie",
+   "Knie kippen nach innen"
+  ],
+  "atmung": "Beim Hochdrücken ausatmen, beim Absenken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Stoßfrei, Kniewinkel bleibt nahezu konstant bei ca. 90°. Füße eher etwas weiter vorn stellen, falls die Kniescheibe Druck meldet. Langhantel immer gepolstert und kontrolliert auflegen.",
+  "wger_id": 1642,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/1642/a81ad922-caf5-47f8-99b4-640cb0717436.webp",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "AlucardEvil40",
+    "quelle": "wger.de Übung 1642 (https://wger.de/exercise/1642/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Y0bmWyhsLXQ",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1642/view",
+   "https://www.youtube.com/watch?v=Y0bmWyhsLXQ"
+  ]
+ },
+ {
+  "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+  "name_en": "Dumbbell Romanian Deadlift",
+  "category": "Beine",
+  "orte": [
+   "Zuhause",
+   "Studio"
+  ],
+  "equipment": [
+   "Kurzhantel",
+   "Langhantel"
+  ],
+  "muscles": [
+   "Beinbeuger",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Unterer Rücken",
+   "Trapez"
+  ],
+  "ausgangsposition": "Hüftbreiter Stand, Knie leicht gebeugt (bleiben so), Hanteln vor den Oberschenkeln, Rücken gerade, Schultern tief.",
+  "schritte": [
+   "Hüfte nach hinten schieben, Oberkörper mit geradem Rücken nach vorn neigen.",
+   "Hanteln nah an den Beinen bis etwa unter die Knie/Schienbeinmitte gleiten lassen.",
+   "Am tiefsten Punkt Dehnung in der Oberschenkelrückseite spüren.",
+   "Über das Gesäß die Hüfte nach vorn schieben und aufrichten."
+  ],
+  "fehler": [
+   "Runder Rücken",
+   "Knie beugen sich immer weiter (wird zur Kniebeuge)",
+   "Hanteln weit vom Körper weg"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Aufrichten ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Hüftdominant: Knie bleiben in leichter, fixer Beugung – keine tiefe Kniebeuge, kein Stoß. Rechter Fuß: Gewicht über den ganzen Fuß verteilen, schuhgestützt stehen.",
+  "wger_id": 1652,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0118-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0118 „Romanian Dead Lift“) – Langhantel-Variante",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0118-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0118 „Romanian Dead Lift“) – Langhantel-Variante",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/1652/0306c8c0-70cc-45d4-92de-6fa72ceaa834.webp",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "AlucardEvil40",
+    "quelle": "wger.de Übung 1652 (https://wger.de/exercise/1652/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=n9HS63PRILs",
+  "video_kanal": "Trainingslab",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1652/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=n9HS63PRILs"
+  ]
+ },
+ {
+  "name": "Kniebeuge zur Bank (Box Squat, hohe Bank)",
+  "name_en": "Box Squat (high box)",
+  "category": "Beine",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Kurzhantel",
+   "Bank"
+  ],
+  "muscles": [
+   "Oberschenkel vorne",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Bauch"
+  ],
+  "ausgangsposition": "Vor einer Bank, einem Stuhl oder Hotelbett stehen (Sitzhöhe so, dass der Kniewinkel beim Sitzen nicht unter ca. 90° geht), Füße etwas breiter als hüftbreit, Fußspitzen leicht nach außen. Optional eine Kurzhantel vor der Brust.",
+  "schritte": [
+   "Hüfte nach hinten schieben, Brust bleibt aufrecht.",
+   "Langsam (3 Sekunden) absenken, bis das Gesäß die Bank berührt – nicht absacken lassen.",
+   "Kurz antippen oder 1 Sekunde sitzen, Spannung behalten.",
+   "Über die ganze Fußsohle aufstehen, Knie zeigen in Richtung der Fußspitzen."
+  ],
+  "fehler": [
+   "Auf die Bank plumpsen",
+   "Knie fallen nach innen",
+   "Fersen heben ab bzw. Gewicht nur auf dem Vorfuß"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Aufstehen ausatmen.",
+  "knie": "vorsicht",
+  "knie_hinweis": "Knieschonende Alternative zur tiefen Kniebeuge: Die Bankhöhe begrenzt die Beugung, das langsame Absenken vermeidet Stöße. Bank lieber höher wählen und erst bei Beschwerdefreiheit absenken. Rechter Fuß: Wenn die Beweglichkeit im Sprunggelenk fehlt, kleine Unterlage unter die Fersen oder breiteren Stand nutzen.",
+  "wger_id": 977,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0136-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0136 „Squats: Dumbbells (to Bench)“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0136-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0136 „Squats: Dumbbells (to Bench)“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/977/view",
+   "https://github.com/everkinetic/data"
+  ]
+ },
+ {
+  "name": "Beinpresse (begrenzter Bewegungsumfang)",
+  "name_en": "Leg Press (limited range)",
+  "category": "Beine",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Maschine"
+  ],
+  "muscles": [
+   "Oberschenkel vorne",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Waden"
+  ],
+  "ausgangsposition": "Rücken und Gesäß fest im Sitz, Füße hüftbreit und eher hoch auf der Plattform, Sicherung gelöst, Knie leicht gebeugt.",
+  "schritte": [
+   "Plattform kontrolliert Richtung Brust sinken lassen, bis die Knie etwa 90° (oder weniger, wenn schmerzhaft) gebeugt sind.",
+   "Gesäß bleibt im Sitz, unterer Rücken am Polster.",
+   "Über die ganze Fußsohle zurückdrücken.",
+   "Oben die Knie nicht ganz durchstrecken."
+  ],
+  "fehler": [
+   "Zu tief – Becken rollt ein und Knie geraten in starke Beugung",
+   "Knie durchdrücken",
+   "Füße zu tief auf der Platte (mehr Kniebelastung)"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Drücken ausatmen.",
+  "knie": "vorsicht",
+  "knie_hinweis": "Gut dosierbar, aber Kniebeugung unter Last. Bewegungsumfang auf einen schmerzfreien Bereich begrenzen (z. B. 90°–20°), Füße hoch auf die Platte stellen. Bei Arthrose-Reizung lieber auf Hip Thrust und Beinbeuger ausweichen. Rechter Fuß: hohe Fußposition verlangt weniger Dorsalflexion.",
+  "wger_id": 371,
+  "wger_bilder": 1,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0127-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0127 „Leg Press“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0127-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0127 „Leg Press“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=cW5Xa2FnJ-E",
+  "video_kanal": "Ann-Kathrin Martin",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/371/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=cW5Xa2FnJ-E"
+  ]
+ },
+ {
+  "name": "Beinbeuger liegend (Maschine)",
+  "name_en": "Lying Leg Curl",
+  "category": "Beine",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Maschine"
+  ],
+  "muscles": [
+   "Beinbeuger"
+  ],
+  "muscles_secondary": [
+   "Waden"
+  ],
+  "ausgangsposition": "Bauchlings auf der Maschine, Knie knapp über der Polsterkante, Fußrolle oberhalb der Fersen/Achillessehne, Hände an den Griffen.",
+  "schritte": [
+   "Hüfte ins Polster drücken.",
+   "Unterschenkel kontrolliert Richtung Gesäß beugen.",
+   "Oben kurz halten.",
+   "Langsam (2–3 Sekunden) zurück, ohne das Gewicht abzulegen."
+  ],
+  "fehler": [
+   "Hüfte hebt ab",
+   "Schwungvolles Hochreißen",
+   "Kniegelenk nicht auf Höhe der Maschinenachse"
+  ],
+  "atmung": "Beim Beugen ausatmen, beim Strecken einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Gelenkstauchung und kein Stoß; stärkt die Oberschenkelrückseite, die das Knie stabilisiert. Mit leichtem Gewicht starten und den Endbereich der Beugung begrenzen, falls es dort zieht. Nach Kreuzband-OP mit Sehnentransplantat individuell steigern.",
+  "wger_id": 365,
+  "wger_bilder": 2,
+  "wger_video": true,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0117-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0117 „Lying Leg Curl Machine“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0117-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0117 „Lying Leg Curl Machine“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Cp83sPJk6zg",
+  "video_kanal": "Dominic Waldenmayer",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/365/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=Cp83sPJk6zg"
+  ]
+ },
+ {
+  "name": "Hüftabduktion an der Maschine",
+  "name_en": "Machine Hip Abduction",
+  "category": "Beine",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Maschine"
+  ],
+  "muscles": [
+   "Gesäß"
+  ],
+  "muscles_secondary": [],
+  "ausgangsposition": "Aufrecht in der Abduktorenmaschine sitzen, Polster an der Außenseite der Knie/Oberschenkel, Rücken an der Lehne.",
+  "schritte": [
+   "Rumpf anspannen, an den Griffen festhalten.",
+   "Beine gegen den Widerstand nach außen drücken.",
+   "Am Ende 1 Sekunde halten.",
+   "Langsam zurückführen, ohne dass das Gewicht aufsetzt."
+  ],
+  "fehler": [
+   "Mit dem Oberkörper nach vorn wippen",
+   "Zu schnelles Zurückfallen",
+   "Zu großes Gewicht mit Teilbewegung"
+  ],
+  "atmung": "Beim Öffnen ausatmen, beim Schließen einatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Keine Kniebewegung, Kraft wirkt über das Polster seitlich am Oberschenkel. Stärkt die Hüftstabilität, die das Knie bei Alltagsbewegungen vor dem Einknicken schützt.",
+  "wger_id": 1748,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0156-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0156 „Thigh Abductor“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0156-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0156 „Thigh Abductor“)",
+    "position": "ende"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=V3YU77w2AII",
+  "video_kanal": "balance Flensburg",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1748/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=V3YU77w2AII"
+  ]
+ },
+ {
+  "name": "Seitliches Gehen mit Mini-Band (Monster Walk)",
+  "name_en": "Lateral Band Walk",
+  "category": "Beine",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Widerstandsband"
+  ],
+  "muscles": [
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Oberschenkel vorne"
+  ],
+  "ausgangsposition": "Mini-Band oberhalb der Knie (leichter) oder an den Fußgelenken, hüftbreiter Stand, Knie nur leicht gebeugt, Oberkörper aufrecht.",
+  "schritte": [
+   "Rumpf fest, Becken bleibt waagerecht.",
+   "Mit einem Bein kontrolliert einen kleinen Schritt zur Seite machen.",
+   "Das andere Bein nachziehen, ohne dass das Band ganz locker wird.",
+   "8–12 Schritte in eine Richtung, dann zurück."
+  ],
+  "fehler": [
+   "Knie fallen nach innen",
+   "Oberkörper schaukelt seitlich",
+   "Zu große Schritte mit Schwung"
+  ],
+  "atmung": "Gleichmäßig weiteratmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Nur leichte Kniebeugung, kein Stoß. Band oberhalb der Knie platzieren – so wirkt kein Zug über das Kniegelenk. Wer hier Knieschmerz spürt, steht zu tief.",
+  "wger_id": 2618,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/2618/e0a5c993-37a8-4271-9056-7cdf1ad677be.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "wger.de-Community (kein Autor angegeben)",
+    "quelle": "wger.de Übung 2618 (https://wger.de/exercise/2618/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=wEYLSrp8Ry4",
+  "video_kanal": "RitteDevMovement",
+  "video_sprache": "en",
+  "quellen": [
+   "https://wger.de/exercise/2618/view",
+   "https://www.youtube.com/watch?v=wEYLSrp8Ry4"
+  ]
+ },
+ {
+  "name": "Tiefe Kniebeuge mit Langhantel",
+  "name_en": "Barbell Full Squat",
+  "category": "Beine",
+  "orte": [
+   "Studio"
+  ],
+  "equipment": [
+   "Langhantel"
+  ],
+  "muscles": [
+   "Oberschenkel vorne",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Unterer Rücken",
+   "Waden"
+  ],
+  "ausgangsposition": "Langhantel auf dem oberen Trapez, Füße schulterbreit, Fußspitzen leicht nach außen.",
+  "schritte": [
+   "Hüfte und Knie gleichzeitig beugen, Brust aufrecht.",
+   "Tief absenken, bis die Hüfte unter Kniehöhe ist.",
+   "Über die ganze Fußsohle aufstehen.",
+   "Oben Knie nicht durchdrücken."
+  ],
+  "fehler": [
+   "Knie fallen nach innen",
+   "Runder unterer Rücken am tiefsten Punkt",
+   "Fersen heben ab"
+  ],
+  "atmung": "Vor dem Absenken einatmen und Rumpf stabilisieren, beim Aufstehen ausatmen.",
+  "knie": "meiden",
+  "knie_hinweis": "Nur als Referenz im Katalog: Tiefe Kniebeugung unter hoher Last ist bei Arthrose Grad 3 und eingeschränkt beugbarem rechten Fuß ungünstig. Alternativen: Kniebeuge zur Bank (hohe Bank), Beinpresse mit begrenztem Bewegungsumfang, Hip Thrust.",
+  "wger_id": 1801,
+  "wger_bilder": 2,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0122-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0122 „Barbell Squat“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0122-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0122 „Barbell Squat“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/1801/60043328-1cfb-4289-9865-aaf64d5aaa28.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Workout Guru",
+    "quelle": "wger.de Übung 1801 (https://wger.de/exercise/1801/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Hvzc-yEquAo",
+  "video_kanal": "FIT FOR FUN",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/1801/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=Hvzc-yEquAo"
+  ]
+ },
+ {
+  "name": "Ausfallschritte",
+  "name_en": "Lunges",
+  "category": "Beine",
+  "orte": [
+   "Zuhause",
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Körpergewicht",
+   "Kurzhantel"
+  ],
+  "muscles": [
+   "Oberschenkel vorne",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Waden"
+  ],
+  "ausgangsposition": "Aufrecht stehen, Füße hüftbreit, optional Kurzhanteln seitlich.",
+  "schritte": [
+   "Großen Schritt nach vorn machen.",
+   "Hinteres Knie Richtung Boden senken, beide Knie ca. 90°.",
+   "Über die vordere Ferse zurück in den Stand drücken.",
+   "Bein wechseln."
+  ],
+  "fehler": [
+   "Vorderes Knie fällt nach innen",
+   "Hinteres Knie schlägt auf den Boden",
+   "Oberkörper kippt nach vorn"
+  ],
+  "atmung": "Beim Absenken einatmen, beim Hochdrücken ausatmen.",
+  "knie": "meiden",
+  "knie_hinweis": "Nur als Referenz im Katalog: Tiefe Ausfallschritte bedeuten starke Kniebeugung auf einem Bein plus Abbremsen – bei mehrfachen Kreuzbandrissen und Arthrose ungünstig; zudem verlangt das hintere Bein volle Zehenbeugung im (eingeschränkten) rechten Fuß. Alternativen: Beckenheben, Hip Thrust, seitliches Gehen mit Band, Kniebeuge zur Bank.",
+  "wger_id": 984,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0115-relaxation.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0115 „Lunges: Dumbbell“)",
+    "position": "start"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/everkinetic/data/main/dist/png/0115-tension.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "Everkinetic / Greg Priday (everkinetic.com)",
+    "quelle": "Everkinetic (github.com/everkinetic/data, Übung 0115 „Lunges: Dumbbell“)",
+    "position": "ende"
+   },
+   {
+    "url": "https://wger.de/media/exercise-images/999/d0931eb3-8db0-4049-bb08-aa4036072056.jfif",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "philip",
+    "quelle": "wger.de Übung 999 (https://wger.de/exercise/999/view) – Rückwärts-Variante (wger 999)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=oqfoPtRkock",
+  "video_kanal": "Coach Stef",
+  "video_sprache": "de",
+  "quellen": [
+   "https://wger.de/exercise/984/view",
+   "https://github.com/everkinetic/data",
+   "https://www.youtube.com/watch?v=oqfoPtRkock"
+  ]
+ },
+ {
+  "name": "Fahrradergometer / Heimtrainer",
+  "name_en": "Stationary Bike",
+  "category": "Cardio",
+  "orte": [
+   "Studio",
+   "Zuhause",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Ergometer"
+  ],
+  "muscles": [
+   "Oberschenkel vorne",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Waden"
+  ],
+  "ausgangsposition": "Sattelhöhe so einstellen, dass das Knie am tiefsten Pedalpunkt nur noch leicht gebeugt ist (ca. 25–30°); Fuß mit dem Ballen bzw. Mittelfuß auf dem Pedal.",
+  "schritte": [
+   "5 Minuten locker einfahren (niedriger Widerstand, 70–90 Umdrehungen/min).",
+   "Hauptteil 20–40 Minuten in moderatem Tempo (man kann noch sprechen).",
+   "Optional für den Fettstoffwechsel: kurze Intervalle mit höherem Widerstand im Sitzen, kein Wiegetritt.",
+   "5 Minuten locker ausfahren."
+  ],
+  "fehler": [
+   "Sattel zu tief – Knie wird stark gebeugt und belastet",
+   "Zu hoher Widerstand bei niedriger Trittfrequenz",
+   "Wiegetritt im Stehen"
+  ],
+  "atmung": "Ruhig durch die Nase bzw. gleichmäßig atmen; bei Intervallen bewusst ausatmen.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Stoßfrei und mit gut steuerbarem Kniewinkel – eine der knieschonendsten Ausdauerformen. Sattel eher etwas höher, Widerstand moderat, hohe Trittfrequenz. Rechter Fuß: Pedal unter dem Mittelfuß, so muss das Sprunggelenk wenig beugen.",
+  "wger_id": 1618,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/1618/c18baedc-ff98-4fb2-b4f5-38a05c12f637.png",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "wger.de-Community (kein Autor angegeben)",
+    "quelle": "wger.de Übung 1618 (https://wger.de/exercise/1618/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/1618/view"
+  ]
+ },
+ {
+  "name": "Crosstrainer (Ellipsentrainer)",
+  "name_en": "Elliptical Trainer",
+  "category": "Cardio",
+  "orte": [
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Crosstrainer"
+  ],
+  "muscles": [
+   "Oberschenkel vorne",
+   "Gesäß"
+  ],
+  "muscles_secondary": [
+   "Beinbeuger",
+   "Schultern",
+   "Latissimus"
+  ],
+  "ausgangsposition": "Aufrecht auf den Pedalen stehen, Füße ganz aufgesetzt, Hände an den beweglichen Griffen.",
+  "schritte": [
+   "Mit niedrigem Widerstand 5 Minuten einlaufen.",
+   "Arme aktiv mitarbeiten lassen (Schieben und Ziehen).",
+   "20–40 Minuten im moderaten Bereich, Oberkörper aufrecht.",
+   "Zum Schluss Tempo und Widerstand reduzieren."
+  ],
+  "fehler": [
+   "Auf die Griffe stützen und vorbeugen",
+   "Nur auf den Zehen stehen",
+   "Zu hoher Widerstand mit ruckartiger Bewegung"
+  ],
+  "atmung": "Gleichmäßig atmen, Belastung so wählen, dass Sprechen noch möglich ist.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Kein Aufprall, Füße bleiben auf den Pedalen. Die Kniebeugung ist moderat; Geräte mit kürzerer Schrittlänge sind meist angenehmer. Rechter Fuß: Ganzen Fuß aufsetzen, Ferse nicht hochdrücken.",
+  "wger_id": 962,
+  "wger_bilder": 0,
+  "wger_video": false,
+  "bilder": [],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/962/view"
+  ]
+ },
+ {
+  "name": "Zügiges Gehen auf dem Laufband (leichte Steigung)",
+  "name_en": "Incline Treadmill Walking",
+  "category": "Cardio",
+  "orte": [
+   "Studio",
+   "Unterwegs"
+  ],
+  "equipment": [
+   "Laufband"
+  ],
+  "muscles": [
+   "Gesäß",
+   "Waden"
+  ],
+  "muscles_secondary": [
+   "Oberschenkel vorne",
+   "Beinbeuger"
+  ],
+  "ausgangsposition": "Aufrecht auf dem Laufband, Sicherheitsclip befestigt, Start mit langsamer Geschwindigkeit und 0 % Steigung.",
+  "schritte": [
+   "3–5 Minuten flach einlaufen.",
+   "Steigung schrittweise auf 3–8 % erhöhen, Tempo zügig (ca. 4,5–6 km/h).",
+   "20–40 Minuten gehen, ohne sich an den Griffen festzuhalten.",
+   "Zum Schluss Steigung auf 0 % und langsam auslaufen."
+  ],
+  "fehler": [
+   "An den Griffen festhalten und nach hinten lehnen",
+   "Zu hohe Steigung mit sehr kurzen, zehenlastigen Schritten",
+   "Joggen statt gehen (Stoßbelastung)"
+  ],
+  "atmung": "Gleichmäßig atmen; Belastung so wählen, dass Sprechen noch möglich ist.",
+  "knie": "knieschonend",
+  "knie_hinweis": "Gehen statt Laufen vermeidet die Stoßbelastung. Bergauf ist für das Knie angenehmer als bergab – daher kein Gefälle. Rechter Fuß: Steigung durch die eingeschränkte Sprunggelenksbeugung begrenzen; wenn die Wade oder der Fuß zieht, flacher gehen.",
+  "wger_id": 1615,
+  "wger_bilder": 1,
+  "wger_video": false,
+  "bilder": [
+   {
+    "url": "https://wger.de/media/exercise-images/1615/7792295c-83b6-4ea8-9353-ce02f0ad2559.jpg",
+    "lizenz": "CC-BY-SA 4.0",
+    "urheber": "wger.de-Community (kein Autor angegeben)",
+    "quelle": "wger.de Übung 1615 (https://wger.de/exercise/1615/view)",
+    "position": "einzeln"
+   }
+  ],
+  "video_url": "",
+  "video_kanal": "",
+  "video_sprache": "",
+  "quellen": [
+   "https://wger.de/exercise/1615/view"
+  ]
+ }
+]
