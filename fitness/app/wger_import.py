@@ -13,6 +13,8 @@ import db
 
 WGER = "https://wger.de"
 LANG_DE, LANG_EN = 1, 2
+# Erhöhen, wenn der Import neue Felder liefert – dann wird beim Start neu importiert
+IMPORT_VERSION = "2"
 
 status = {"running": False, "done": 0, "total": 0, "error": "", "finished": False}
 
@@ -79,6 +81,10 @@ def _parse(item):
     cat_name = cat.get("name", "") if isinstance(cat, dict) else ""
     images = item.get("images") or []
     main = next((i for i in images if i.get("is_main")), images[0] if images else None)
+    # Hauptbild zuerst, danach die übrigen (meist Start- und Endposition)
+    ordered = ([main] if main else []) + [i for i in images if i is not main]
+    image_urls = [i.get("image") for i in ordered if isinstance(i, dict) and i.get("image")]
+    videos = [v.get("video") for v in item.get("videos") or [] if isinstance(v, dict) and v.get("video")]
     lic = item.get("license") or {}
     lic_txt = lic.get("short_name", "") if isinstance(lic, dict) else ""
     author = item.get("license_author") or (t.get("license_author") if t else "") or ""
@@ -95,6 +101,8 @@ def _parse(item):
         "muscles_secondary": [_muscle(m) for m in item.get("muscles_secondary") or [] if isinstance(m, dict)],
         "equipment": [e for e in equipment if e],
         "image_url": (main or {}).get("image", "") or "",
+        "images": image_urls,
+        "wger_video": videos[0] if videos else "",
         "license": f"wger.de, {lic_txt or 'CC-BY-SA'}" + (f", {author}" if author else ""),
     }
 
@@ -114,17 +122,20 @@ def run_import():
                 # Eigene Einträge (knieschonend, Favorit, Notizen) bleiben beim Update erhalten
                 db.ex(
                     """INSERT INTO exercises(wger_id,name,description,category,muscles,muscles_secondary,
-                       equipment,image_url,license) VALUES(?,?,?,?,?,?,?,?,?)
+                       equipment,image_url,images,wger_video,license) VALUES(?,?,?,?,?,?,?,?,?,?,?)
                        ON CONFLICT(wger_id) DO UPDATE SET name=excluded.name, description=excluded.description,
                        category=excluded.category, muscles=excluded.muscles,
                        muscles_secondary=excluded.muscles_secondary, equipment=excluded.equipment,
-                       image_url=excluded.image_url, license=excluded.license""",
+                       image_url=excluded.image_url, images=excluded.images,
+                       wger_video=excluded.wger_video, license=excluded.license""",
                     (p["wger_id"], p["name"], p["description"], p["category"],
                      json.dumps(p["muscles"], ensure_ascii=False),
                      json.dumps(p["muscles_secondary"], ensure_ascii=False),
-                     json.dumps(p["equipment"], ensure_ascii=False), p["image_url"], p["license"]))
+                     json.dumps(p["equipment"], ensure_ascii=False), p["image_url"],
+                     json.dumps(p["images"]), p["wger_video"], p["license"]))
             url = page.get("next")
         db.set_setting("wger_imported", db.today())
+        db.set_setting("wger_import_version", IMPORT_VERSION)
     except Exception as e:  # noqa: BLE001 – Fehler wird in der App angezeigt
         status["error"] = str(e)
     finally:

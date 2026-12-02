@@ -315,6 +315,71 @@ views.session = async (id) => {
   };
 };
 
+
+// ------------------------------------------------------------ Muskelfigur (Ersatz, wenn kein Bild da ist)
+const MUSCLE_REGION = {
+  "Brust": "ch", "Bauch": "ab", "Seitliche Bauchmuskeln": "ab", "Bizeps": "bi", "Oberarm (Brachialis)": "bi",
+  "Schultern": "sh", "Trizeps": "tr", "Latissimus": "la", "Trapez": "la", "Unterer Rücken": "lb",
+  "Sägemuskel": "ch", "Gesäß": "gl", "Beinbeuger": "hm", "Oberschenkel vorne": "qu",
+  "Waden": "ca", "Waden (Soleus)": "ca",
+};
+const BACK_REGIONS = ["tr", "la", "lb", "gl", "hm", "ca"];
+function muscleFigure(e, size = 40) {
+  const reg = (list) => (list || []).map((m) => MUSCLE_REGION[m]).filter(Boolean);
+  const p = reg(e.muscles), q = reg(e.muscles_secondary);
+  const f = (k) => (p.includes(k) ? "var(--fast)" : q.includes(k) ? "var(--fast-soft)" : "none");
+  const back = p.length ? BACK_REGIONS.includes(p[0]) : false;
+  const st = 'stroke="var(--muted)" stroke-width="0.8"';
+  const r = (x, y, w, h, k, rx = 2) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${k ? f(k) : "none"}" ${st}/>`;
+  const body = back
+    ? r(12, 14, 16, 16, "la", 3) + r(14, 31, 12, 7, "lb") + r(7, 15, 4, 12, "tr") + r(29, 15, 4, 12, "tr")
+      + r(6, 28, 4, 11) + r(30, 28, 4, 11) + r(13, 38, 14, 8, "gl", 3)
+      + r(13, 47, 6, 12, "hm", 3) + r(21, 47, 6, 12, "hm", 3) + r(13.5, 60, 5, 15, "ca", 2.5) + r(21.5, 60, 5, 15, "ca", 2.5)
+    : r(12, 14, 16, 11, "ch", 3) + r(14, 26, 12, 12, "ab") + r(7, 15, 4, 12, "bi") + r(29, 15, 4, 12, "bi")
+      + r(6, 28, 4, 11) + r(30, 28, 4, 11) + r(9, 12, 5, 5, "sh") + r(26, 12, 5, 5, "sh")
+      + r(13, 40, 6, 18, "qu", 3) + r(21, 40, 6, 18, "qu", 3) + r(13.5, 60, 5, 15, null, 2.5) + r(21.5, 60, 5, 15, null, 2.5);
+  return `<svg width="${size}" height="${size * 2}" viewBox="0 0 40 80" aria-hidden="true"><circle cx="20" cy="7" r="5" fill="none" ${st}/>${body}</svg>`;
+}
+
+// ------------------------------------------------------------ Bewegungs-Animation und Video
+function heroHtml(e) {
+  if (!e.image_count) return `<div class="hero fig">${muscleFigure(e, 70)}</div>`;
+  if (e.image_count < 2) return `<img class="hero" src="img/${e.id}" alt="">`;
+  const imgs = Array.from({ length: e.image_count }, (_, i) =>
+    `<img src="img/${e.id}${i ? "/" + i : ""}" alt="" class="${i ? "" : "on"}">`).join("");
+  return `<div class="hero flip" id="flip">${imgs}<span class="flip-tag" id="flip-tag">⏸ Bewegung</span></div>`;
+}
+function startFlip(s) {
+  const box = $("#flip", s); if (!box) return;
+  const imgs = [...box.querySelectorAll("img")]; let i = 0, paused = false;
+  const t = setInterval(() => {
+    if (!box.isConnected) return clearInterval(t);
+    if (paused) return;
+    imgs[i].classList.remove("on"); i = (i + 1) % imgs.length; imgs[i].classList.add("on");
+  }, 1100);
+  box.onclick = () => { paused = !paused; $("#flip-tag", s).textContent = paused ? "▶ Bewegung" : "⏸ Bewegung"; };
+}
+function youtubeId(url) {
+  const m = String(url).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
+  return m ? m[1] : "";
+}
+function videoHtml(e) {
+  const search = "https://www.youtube.com/results?search_query=" + encodeURIComponent(e.name + " Ausführung richtig");
+  let player = "";
+  if (e.video_url) {
+    const yt = youtubeId(e.video_url);
+    player = yt
+      ? `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0&playsinline=1" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`
+      : `<a href="${esc(e.video_url)}" target="_blank" rel="noopener">Video öffnen ↗</a>`;
+  } else if (e.wger_video) {
+    player = `<div class="video"><video src="${esc(e.wger_video)}" controls playsinline loop muted preload="metadata"></video></div>`;
+  }
+  return `<label>Ausführungsvideo</label>${player}
+    <div class="row" style="margin-top:6px"><input id="vid-url" class="grow" placeholder="YouTube-Link einfügen" value="${esc(e.video_url || "")}">
+      <button class="secondary" id="vid-save">Speichern</button></div>
+    <a class="small" href="${search}" target="_blank" rel="noopener">Passendes Video auf YouTube suchen ↗</a>`;
+}
+
 // ------------------------------------------------------------ ÜBUNGEN
 const exFilter = { q: "", muscle: "", category: "", knee: false, fav: false, images: false };
 let filtersCache;
@@ -343,7 +408,7 @@ function exerciseFilterHtml(f) {
 function exerciseListHtml(list) {
   if (!list.length) return `<div class="empty">Keine Übungen gefunden</div>`;
   return list.map((e) => `<div class="list-item" data-id="${e.id}">
-    <div class="thumb" style="${e.has_image ? `background-image:url(img/${e.id})` : ""}">${e.has_image ? "" : "🏋︎"}</div>
+    <div class="thumb" style="${e.has_image ? `background-image:url(img/${e.id})` : ""}">${e.has_image ? "" : muscleFigure(e, 24)}</div>
     <div class="grow"><b>${e.favorite ? "★ " : ""}${esc(e.name)}</b> ${kneeBadge(e.knee_safe)}
       <div class="muted small">${esc([...new Set([e.category, ...e.muscles])].filter(Boolean).join(" · "))}</div></div></div>`).join("");
 }
@@ -392,7 +457,7 @@ async function exerciseSheet(id) {
   const hist = e.history;
   const best = hist.length ? Math.max(...hist.map((h) => h.max_weight || 0)) : 0;
   openSheet(`
-    ${e.has_image ? `<img class="hero" src="img/${e.id}" alt="">` : ""}
+    ${heroHtml(e)}
     <div class="row spread" style="margin-top:8px"><h2 style="margin:0">${esc(e.name)}</h2>
       <button class="icon" id="fav">${e.favorite ? "★" : "☆"}</button></div>
     <div class="muted small">${esc(e.category)}</div>
@@ -406,6 +471,7 @@ async function exerciseSheet(id) {
       <button class="chip ${e.knee_safe == null ? "on" : ""}" data-k="">unklar</button>
     </div>
     ${e.description ? `<label>Ausführung</label><div class="desc">${esc(e.description)}</div>` : ""}
+    ${videoHtml(e)}
     <label>Eigene Notiz</label><input id="ex-note" value="${esc(e.notes)}" placeholder="z. B. Füße enger, nur halbe ROM">
     ${hist.length ? `<hr><h2>Fortschritt</h2><div class="muted small">${hist.length} Einheiten${best ? " · Bestwert " + fmtNum(best) + " kg" : ""}</div>
       ${best ? lineChart(hist.filter((h) => h.max_weight).map((h) => ({ x: h.day, y: h.max_weight })), "Höchstes Gewicht pro Einheit (kg)")
@@ -420,6 +486,11 @@ async function exerciseSheet(id) {
     }));
     $("#ex-note", s).onchange = (ev) => api("PATCH", `api/exercises/${e.id}`, { notes: ev.target.value });
     if (e.custom) $("#ex-edit", s).onclick = () => exerciseForm(e);
+    startFlip(s);
+    $("#vid-save", s).onclick = async () => {
+      await api("PATCH", `api/exercises/${e.id}`, { video_url: $("#vid-url", s).value });
+      toast("Video gespeichert"); exerciseSheet(e.id);
+    };
   });
 }
 

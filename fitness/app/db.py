@@ -91,7 +91,7 @@ CREATE INDEX IF NOT EXISTS idx_sets_ex ON session_sets(exercise_id);
 CREATE INDEX IF NOT EXISTS idx_sessions_started ON sessions(started);
 """
 
-JSON_COLS = ("muscles", "muscles_secondary", "equipment")
+JSON_COLS = ("muscles", "muscles_secondary", "equipment", "images")
 
 
 def connect():
@@ -102,7 +102,18 @@ def connect():
     con.execute("PRAGMA foreign_keys = ON")
     con.execute("PRAGMA journal_mode = WAL")
     con.executescript(SCHEMA)
+    _migrate(con)
     return con
+
+
+def _migrate(con):
+    """Neue Spalten für bestehende Datenbanken nachrüsten."""
+    cols = {r[1] for r in con.execute("PRAGMA table_info(exercises)")}
+    for name, ddl in (("images", "TEXT DEFAULT '[]'"), ("video_url", "TEXT DEFAULT ''"),
+                      ("wger_video", "TEXT DEFAULT ''")):
+        if name not in cols:
+            con.execute(f"ALTER TABLE exercises ADD COLUMN {name} {ddl}")
+    con.commit()
 
 
 _con = None
@@ -149,6 +160,11 @@ def exercise_row(r):
         except ValueError:
             r[k] = []
     r["has_image"] = bool(r.get("image_local") or r.get("image_url"))
+    # Anzahl Bilder für die Bewegungs-Animation (eigenes Foto ersetzt die wger-Bilder)
+    if r.get("custom"):
+        r["image_count"] = 1 if r["has_image"] else 0
+    else:
+        r["image_count"] = len(r.get("images") or []) or (1 if r["has_image"] else 0)
     return r
 
 

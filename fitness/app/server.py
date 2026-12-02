@@ -355,6 +355,10 @@ def api_exercise_patch(h, m):
     eid = int(m[1])
     need(db.q1("SELECT id FROM exercises WHERE id=?", (eid,)))
     b = h.body
+    if "video_url" in b:
+        v = (b["video_url"] or "").strip()
+        need(v == "" or re.match(r"^https?://", v), "Bitte einen Link mit https:// eingeben", 400)
+        db.ex("UPDATE exercises SET video_url=? WHERE id=?", (v[:500], eid))
     for k in ("name", "description", "category", "notes", "knee_safe", "favorite"):
         if k in b:
             db.ex(f"UPDATE exercises SET {k}=? WHERE id=?", (b[k], eid))
@@ -657,9 +661,10 @@ class Handler(BaseHTTPRequestHandler):
             self._send(500, {"error": "Interner Fehler"})
 
     def _static(self, path):
-        mt = re.match(r"^img/(\d+)$", path)
+        mt = re.match(r"^img/(\d+)(?:/(\d+))?$", path)
         if mt:
-            return self._image(int(mt[1]))
+            n = int(mt[2] or 0)
+            return self._image(int(mt[1])) if n == 0 else self._image_n(int(mt[1]), n)
         if path in ("", "index.html"):
             path = "index.html"
         full = os.path.realpath(os.path.join(STATIC, path))
@@ -698,6 +703,26 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, f.read(), mimetypes.guess_type(path)[0] or "image/png",
                        {"Cache-Control": "max-age=604800"})
 
+    def _image_n(self, eid, n):
+        """Weitere wger-Bilder (z. B. Endposition) – werden beim ersten Abruf lokal gespeichert."""
+        e = db.exercise_row(db.q1("SELECT * FROM exercises WHERE id=?", (eid,)))
+        if not e or e["custom"] or n >= len(e["images"]):
+            return self._send(404, "Kein Bild", "text/plain")
+        url = e["images"][n]
+        if url.startswith("/"):
+            url = wger_import.WGER + url
+        ext = os.path.splitext(urlparse(url).path)[1].lower() or ".png"
+        path = os.path.join(db.IMG_DIR, f"wger_{e['wger_id']}_{n}{ext}")
+        if not os.path.isfile(path):
+            try:
+                wger_import.fetch_image(url, path)
+            except Exception as ex_:  # noqa: BLE001
+                print("Bild-Download fehlgeschlagen:", url, ex_)
+                return self._send(404, "Kein Bild", "text/plain")
+        with open(path, "rb") as f:
+            self._send(200, f.read(), mimetypes.guess_type(path)[0] or "image/png",
+                       {"Cache-Control": "max-age=604800"})
+
     def do_GET(self):
         self._handle("GET")
 
@@ -717,8 +742,8 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     db.con()
     # Beim ersten Start Übungsdatenbank automatisch holen
-    if not db.get_setting("wger_imported") and db.q1("SELECT COUNT(*) n FROM exercises WHERE custom=0")["n"] == 0 \
-            and not DEV:
+    # Beim ersten Start oder nach einem Import-Update (neue Felder) Übungsdatenbank holen
+    if not DEV and db.get_setting("wger_import_version") != wger_import.IMPORT_VERSION:
         wger_import.start()
     threading.Thread(target=sensor_loop, daemon=True).start()
     print(f"Fitness-Add-on läuft auf Port {PORT}")

@@ -102,3 +102,13 @@ svg.chart .grid { stroke: var(--line); }
 .empty { text-align: center; color: var(--muted); padding: 24px 8px; }
 .desc { white-space: pre-wrap; font-size: 14px; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 12px 0; }
+
+/* Bewegungs-Animation (wechselt zwischen Start- und Endposition) */
+.flip { position: relative; height: 260px; overflow: hidden; cursor: pointer; }
+.flip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .35s; }
+.flip img.on { opacity: 1; }
+.flip-tag { position: absolute; right: 8px; bottom: 8px; font-size: 12px; background: rgba(0,0,0,.55); color: #fff;
+  padding: 3px 8px; border-radius: 8px; }
+.hero.fig { display: flex; align-items: center; justify-content: center; height: 180px; background: var(--bg); }
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; }
+.video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
