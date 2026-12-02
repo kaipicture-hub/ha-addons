@@ -2,7 +2,7 @@ name: Fitness
 version: "0.1.0"
 slug: fitness
 description: Privater Trainings- und Fasten-Tracker (nur für Admins sichtbar)
-url: https://github.com/DEIN-GITHUB-NAME/ha-addons
+url: https://github.com/kaipicture-hub/ha-addons
 arch:
   - amd64
   - aarch64
